@@ -7,7 +7,7 @@ tags:
   - rescue
   - beta-blocker-toxicity
   - ccb-toxicity
-status: draft
+status: verified
 sources:
   - "Cardiac Surgery Antiarrhythmic Compendium: Pharmacology, Electrophysiology, Toxicity Protocols & Perioperative Guidelines"
   - "AHA/ACC Focused Update on Management of Cardiac Arrest or Life-Threatening Toxicity Due to Poisoning (2023)"

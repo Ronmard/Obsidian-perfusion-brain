@@ -7,7 +7,7 @@ tags:
   - hardware
   - circuitry
   - positive-displacement
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
@@ -25,7 +25,7 @@ sources:
 - **Hemodynamic Characteristics:**
   - **Afterload-Independent Flow:** Delivers a fixed stroke volume per revolution regardless of downstream resistance (up to the point of tubing rupture or retrograde slip in under-occluded heads).
   - **No Retrograde Exsanguination at Zero RPM:** When properly occluded, the compressed raceway prevents backward blood flow from the patient when the pump is turned off (unlike a [[Centrifugal Pump]], which requires immediate line clamping).
-  - **Tubing Materials:** Medical-grade PVC (common for standard CPB; stiffens with hypothermia), **silicone** (superior flexibility during hypothermia, lower hemolysis, higher spallation/tear risk over long runs), or **Tygon** (low spallation, high durability).
+  - **Tubing Materials:** Medical-grade **PVC** (standard CPB tubing; stiffens with hypothermia; proprietary low-spallation formulations such as **Tygon** offer improved durability) or **silicone** (superior flexibility during hypothermia and lower hemolysis, but higher spallation/tear risk over long runs).
 
 ## Clinical Targets & Formulas
 - **Volumetric Flow Equation:**

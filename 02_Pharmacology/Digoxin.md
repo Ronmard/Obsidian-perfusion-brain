@@ -7,7 +7,7 @@ tags:
   - class-v
   - cardiac-glycoside
   - poaf
-status: draft
+status: verified
 sources:
   - "Cardiac Surgery Antiarrhythmic Compendium: Pharmacology, Electrophysiology, Toxicity Protocols & Perioperative Guidelines"
   - "AHA/ACC/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation"

@@ -7,7 +7,7 @@ tags:
   - class-v
   - miscellaneous-antiarrhythmics
   - electrolytes
-status: draft
+status: verified
 sources:
   - "Cardiac Surgery Antiarrhythmic Compendium: Pharmacology, Electrophysiology, Toxicity Protocols & Perioperative Guidelines"
   - "AHA/ACC/HRS Guideline for Management of Patients With Supraventricular Tachycardia"
@@ -32,16 +32,17 @@ sources:
 ## Clinical Targets & Formulas
 - **[[Adenosine]] Dosing & Central-Line / Transplant Adjustment:**
   - **Standard Rapid IV Push:** $6\text{ mg} \to 12\text{ mg}$ via large proximal vein with immediate saline flush.
-  - **Halve Initial Dose ($3\text{ mg}$):** Mandatory when administering via a **central venous line** or in **post–heart transplant** patients (denervation hypersensitivity).
+  - **Halve Initial Dose ($3\text{ mg}$):** Mandatory when administering via a **central venous line** or with concurrent dipyridamole/carbamazepine.
+  - **Post–Heart Transplant Caution:** Generally **avoid [[Adenosine]]** if alternatives exist due to extreme denervation hypersensitivity; if used, start at **$1\text{--}1.5\text{ mg}$** (max $3\text{ mg}$) with immediate pacing backup.
 - **[[Digoxin]] Therapeutic Window:**
   - **Target Serum Concentration:** **$0.5\text{--}0.9\text{ ng/mL}$** (narrow therapeutic index; $t_{1/2} = 36\text{--}48\text{ h}$, renally cleared).
 - **[[Magnesium Sulfate]] Dosing & Post-CPB Electrolyte Targets:**
-  - **Torsades de Pointes (TdP):** **$2\text{ g}$ IV over $1\text{--}2\text{ min}$** regardless of measured serum $\text{Mg}^{2+}$.
+  - **Torsades de Pointes (TdP):** **$2\text{ g}$ IV** regardless of measured serum $\text{Mg}^{2+}$ (over **$1\text{--}2\text{ min}$** in pulseless/arrest TdP, or **$5\text{--}15\text{ min}$** in perfusing TdP to minimize acute hypotension).
   - **Post-CPB POAF Prophylaxis Targets:** Maintain serum **$\text{Mg}^{2+} > 2.0\text{ mg/dL}$** and **$\text{K}^+ > 4.0\text{ mEq/L}$**.
   - **Hypermagnesemia Antidote:** IV **calcium gluconate $1\text{--}2\text{ g}$**.
 
 ## Pearls & Pitfalls
-- **Heart Transplant Denervation Hypersensitivity ([[Adenosine]]):** Denervated cardiac allografts exhibit extreme $\text{A}_1$ receptor sensitivity—standard $6\text{ mg}$ doses can cause prolonged asystole; halve the initial dose to **$3\text{ mg}$** (or avoid if alternatives exist). Also avoid in **severe asthma** (bronchospasm) and **pre-excited AF (WPW)**.
+- **Heart Transplant Denervation Hypersensitivity ([[Adenosine]]):** Denervated cardiac allografts exhibit extreme $\text{A}_1$ receptor sensitivity—even $3\text{ mg}$ doses can cause prolonged asystole; **avoid if alternatives exist**, or start at **$1\text{--}1.5\text{ mg}$** with immediate pacing backup. Also avoid in **severe asthma** (bronchospasm) and **pre-excited AF (WPW)**.
 - **[[Digoxin]] Loses Efficacy in High Sympathetic States:** Because digoxin relies heavily on vagal tone for AV nodal slowing, it is **ineffective during high-catecholamine post-op states** (pain, fever, inotrope infusions, early mobilization) and is best reserved as a resting rate-control adjunct in HFrEF or hypotension.
 - **[[Digoxin]] Toxicity Traps Post-CPB:** Risk surges dramatically with **[[Acute Kidney Injury on CPB]]**, **hypokalemia** (since $\text{K}^+$ competes with digoxin at the $\text{Na}^+/\text{K}^+$-ATPase binding site), hypomagnesemia, and concurrent **[[Amiodarone]]** therapy.
 - **[[Magnesium Sulfate]] Does Not Shorten QTc:** Magnesium terminates TdP by suppressing L-type $\text{Ca}^{2+}$-mediated **early afterdepolarizations (EADs)** without altering the underlying QTc interval—always correct hypokalemia and remove QT-prolonging triggers concurrently.

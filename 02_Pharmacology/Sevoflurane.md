@@ -7,7 +7,7 @@ tags:
   - anesthesia
   - vasodilator
   - myocardial-protection
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Hensley's Practical Approach to Cardiothoracic Anesthesia, 6th Ed."
@@ -22,7 +22,7 @@ sources:
   - **Central Nervous System:** Potentiates inhibitory $\text{GABA}_\text{A}$ and glycine receptors and inhibits excitatory NMDA and nicotinic acetylcholine receptors, producing rapid, titratable hypnosis and amnesia without airway pungency (preferred for inhalational induction in [[Pediatric and Neonatal CPB]]).
   - **Cardiovascular System:** Produces dose-dependent decreases in [[Systemic Vascular Resistance]] and [[Mean Arterial Pressure]] with **minimal reflex tachycardia** (preserves heart rate better than [[Isoflurane]] or desflurane, maintaining myocardial $\text{O}_2$ supply/demand balance). Causes modest dose-dependent myocardial depression at high MAC.
   - **Anesthetic Preconditioning (APC):** Activates sarcolemmal and mitochondrial $\text{K}_{\text{ATP}}$ channels, protein kinase C, and pro-survival kinases (RISK pathway), reducing infarct size, post-CPB troponin release, and ischemia-reperfusion injury.
-- **Metabolism & Degradation:** Approximately $2\%\text{--}5\%$ undergoes hepatic CYP2E1 metabolism producing inorganic fluoride ($\text{F}^-$) and hexafluoroisopropanol (HFIP); $> 95\%$ is eliminated unchanged via lungs or oxygenator exhaust. Reacts with desiccated $\text{CO}_2$ absorbents (off-CPB anesthesia machine) to form **Compound A** (fluoromethyl-2,2-difluoro-1-[trifluoromethyl]vinyl ether), which is **not** an issue on CPB because CPB circuits use open-circuit sweep gas without $\text{CO}_2$ absorbent.
+- **Metabolism & Degradation:** Approximately $2\%\text{--}5\%$ undergoes hepatic CYP2E1 metabolism producing inorganic fluoride ($\text{F}^-$) and hexafluoroisopropanol (HFIP); $> 95\%$ is eliminated unchanged via lungs or oxygenator exhaust. Off-CPB on an anesthesia machine, sevoflurane reacts with **hydrated strong-base $\text{CO}_2$ absorbents** (containing KOH/NaOH) at low fresh-gas flows to form **Compound A** (fluoromethyl-2,2-difluoro-1-[trifluoromethyl]vinyl ether), whereas **desiccated** $\text{CO}_2$ absorbents trigger an **exothermic degradation reaction** (extreme heat, airway burns, fire, and CO/formaldehyde); neither occurs on CPB because CPB circuits use open-circuit sweep gas without $\text{CO}_2$ absorbent.
 
 ## Clinical Targets & Formulas
 - **Physical & Pharmacokinetic Properties:**

@@ -7,7 +7,7 @@ tags:
   - analgesia
   - eras-cardiac
   - multimodal-analgesia
-status: draft
+status: verified
 sources:
   - "Cardiac Anesthesia Pharmacology Compendium: Induction, Volatile Cardioprotection, Opioids, NMBAs, CPB Kinetics & ERAS Cardiac"
   - "Engelman DT, et al. Guidelines for Perioperative Care in Cardiac Surgery: Enhanced Recovery After Surgery Society Recommendations. JAMA Surg. 2019."

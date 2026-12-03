@@ -7,7 +7,7 @@ tags:
   - opioids
   - analgesics
   - cpb-kinetics
-status: draft
+status: verified
 sources:
   - "Cardiac Anesthesia Pharmacology Compendium: Induction, Volatile Cardioprotection, Opioids, NMBAs, CPB Kinetics & ERAS Cardiac"
   - "Kaplan's Cardiac Anesthesia, 8th Ed."
@@ -34,4 +34,4 @@ sources:
 - **Chest Wall Rigidity ("Wooden Chest"):** Rapid high-dose IV boluses can trigger severe thoracic and laryngeal skeletal muscle rigidity, impairing mask ventilation; treat immediately with a neuromuscular blocking agent (e.g., [[Rocuronium]] or [[Succinylcholine]]) or [[Naloxone]] if not intubated.
 - **Vagal Bradycardia:** Central vagotonic bradycardia is pronounced when combined with [[Class II Antiarrhythmics (Beta-Blockers)|Beta-Blockers]] or [[Dexmedetomidine]]; can be advantageous in [[Aortic Stenosis]] or ischemic heart disease, but monitor for severe bradycardia.
 - **Fast-Track Pitfall:** High cumulative doses ($> 10\text{--}15\ \mu\text{g/kg}$) cause prolonged postoperative respiratory depression, delaying extubation and increasing postoperative ileus and PONV; favor lower doses supplemented by [[Volatile Anesthetics (Cardioprotection and CPB Delivery)|Volatile Anesthetics]] or multimodal analgesia (e.g., [[Methadone]], [[Fascial Plane Blocks (PIFB, TTP and ESP)]]).
-- **Second-Peak Effect:** Redistribution from skeletal muscle and fat stores—plus drug desorption from the [[Hollow-Fiber Membrane Oxygenator|Membrane Oxygenator]] during [[Rewarming Protocol]]—can cause delayed secondary respiratory depression in the ICU.
+- **Second-Peak Effect:** Intraoperative desorption of sequestered fentanyl from the [[Hollow-Fiber Membrane Oxygenator|Membrane Oxygenator]] can elevate plasma levels during [[Rewarming Protocol]] on CPB, while post-CPB redistribution from skeletal muscle, adipose tissue, and reperfused lungs can cause delayed secondary respiratory depression in the ICU.

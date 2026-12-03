@@ -6,7 +6,7 @@ tags:
   - opioid-reversal
   - cardiac-anesthesia
   - antidote
-status: draft
+status: verified
 sources:
   - "Kaplan's Cardiac Anesthesia, 8th Ed."
   - "Hensley's Practical Approach to Cardiothoracic Anesthesia, 6th Ed."
@@ -34,5 +34,5 @@ sources:
 ## Pearls & Pitfalls
 - **Micro-Titration ($40\ \mu\text{g}$) Protects Post-CPB Hemodynamics:** Never administer a full $0.4\text{ mg}$ IV push to a non-arrested post-sternotomy patient—unopposed sympathetic activation causes violent hypertension, tachycardia, myocardial ischemia, and flash pulmonary edema; dilute $0.4\text{ mg}$ in $10\text{ mL}$ saline ($40\ \mu\text{g/mL}$) and titrate $1\text{ mL}$ increments.
 - **Renarcotization Trap ($t_{1/2,\text{naloxone}} < t_{1/2,\text{opioid}}$):** [[Naloxone]] wears off in $30\text{--}60\text{ min}$, outlasted by high-dose [[Fentanyl]], [[Morphine]] (plus M6G), [[Hydromorphone]], and [[Methadone]] ($t_{1/2} = 24\text{--}36\text{ h}$)—repeat dosing or a continuous infusion ($\sim 2/3$ of the effective reversal dose per hour) may be required to prevent delayed ICU apnea.
-- **Post-CPB "Second-Peak" Respiratory Depression:** Redistribution from skeletal muscle/adipose plus desorption of lipophilic [[Fentanyl]]/[[Sufentanil]] from the [[Hollow-Fiber Membrane Oxygenator]] after [[Rewarming Protocol]] can cause delayed ICU hypoventilation responsive to titrated [[Naloxone]].
+- **Post-CPB "Second-Peak" Respiratory Depression:** Post-CPB redistribution of lipophilic [[Fentanyl]]/[[Sufentanil]] from skeletal muscle, adipose tissue, and reperfused lungs after [[Rewarming Protocol]] (distinct from intraoperative desorption off the [[Hollow-Fiber Membrane Oxygenator]] while on CPB) can cause delayed ICU hypoventilation responsive to titrated [[Naloxone]].
 - **High-Affinity / Partial Agonist Caveat:** Buprenorphine binds $\mu$-receptors with extremely high affinity and slow dissociation, often requiring higher [[Naloxone]] doses and prolonged airway surveillance.

@@ -5,7 +5,7 @@ tags:
   - abcp
   - cardioplegia
   - myocardial-protection
-status: draft
+status: verified
 sources:
   - "Buckberg GD. Update on Current Techniques of Myocardial Protection (Ann Thorac Surg, 1995)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."

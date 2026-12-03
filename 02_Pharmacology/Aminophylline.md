@@ -7,7 +7,7 @@ tags:
   - rescue
   - methylxanthine
   - adenosine-antagonist
-status: draft
+status: verified
 sources:
   - "Cardiac Surgery Antiarrhythmic Compendium: Pharmacology, Electrophysiology, Toxicity Protocols & Perioperative Guidelines"
   - "AHA/ACC/HRS Guideline for Management of Patients With Supraventricular Tachycardia"
@@ -18,14 +18,14 @@ sources:
 ## Overview
 - Intravenous **methylxanthine bronchodilator and competitive adenosine receptor antagonist** (ethylenediamine salt of theophylline, $\approx 80\%$ theophylline by weight) belonging to [[Pure Chronotropes, Dromotropes and Vagolytic Agents]], used as the **specific reversal agent** for persistent **[[Adenosine]] toxicity** (belonging to rescue therapy for [[Class V Antiarrhythmics (Miscellaneous Agents)]]).
 - **Mechanism of Action:**
-  - **Competitive Adenosine ($\text{A}_1$ & $\text{A}_2$) Receptor Antagonism:** Directly reverses $\text{A}_1$-mediated AV nodal hyperpolarization/asystole and $\text{A}_2$-mediated bronchospasm and systemic vasodilation.
+  - **Competitive Adenosine ($\text{A}_1$ & $\text{A}_2$) Receptor Antagonism:** Directly reverses $\text{A}_1$-mediated AV nodal hyperpolarization/asystole, $\text{A}_1$/$\text{A}_{2\text{B}}$-mediated bronchospasm, and $\text{A}_{2\text{A}}$-mediated systemic vasodilation.
   - **Non-Selective Phosphodiesterase (PDE) Inhibition:** Increases intracellular $\text{cAMP}$, promoting bronchial smooth muscle relaxation and positive chronotropy/inotropy.
 - **Cardiac Surgery Role:** Reverses **prolonged AV block, refractory asystole, severe bronchospasm, or persistent hypotension** following [[Adenosine]] administration (e.g., in heart transplant recipients with denervation hypersensitivity, dipyridamole co-administration, or severe reactive airway disease); also used occasionally as a rescue agent for **post–heart transplant sinus node dysfunction / bradycardia**.
 - **Contraindications & Cautions:** Contraindicated in hypersensitivity to xanthines or ethylenediamine and uncontrolled seizure disorders; use extreme caution in active peptic ulcer disease, unstable tachyarrhythmias, acute myocardial ischemia, severe hypokalemia, and hepatic congestion or low cardiac output (reduced CYP1A2 clearance markedly increases toxicity risk).
 
 ## Clinical Targets & Formulas
 - **[[Adenosine]] Reversal Dosing:**
-  - **Standard IV Rescue Dose:** **$50\text{--}100\text{ mg}$ IV** (up to $250\text{ mg}$ / $3\text{--}5\text{ mg/kg}$ in severe refractory bradycardia or bronchospasm) infused slowly over **$1\text{--}3\text{ min}$** (avoid rapid push $> 25\text{ mg/min}$).
+  - **Standard IV Rescue Dose:** **$50\text{--}100\text{ mg}$ IV** infused slowly over **$2\text{--}5\text{ min}$** (for severe refractory bradycardia or bronchospasm, larger doses up to **$250\text{ mg}$** or **$3\text{--}5\text{ mg/kg}$** may be given at **$\le 25\text{ mg/min}$**, i.e., over $10\text{--}20\text{ min}$).
 - **Theophylline Therapeutic Window (If Infused Chronically):**
   - **Target Serum Concentration:** **$10\text{--}20\text{ }\mu\text{g/mL}$** (narrow therapeutic index; toxicity increases sharply $> 20\text{ }\mu\text{g/mL}$).
 - **Pharmacokinetics:**

@@ -7,7 +7,7 @@ tags:
   - novel-antiarrhythmics
   - atrial-selective
   - poaf
-status: draft
+status: verified
 sources:
   - "Cardiac Surgery Antiarrhythmic Compendium: Pharmacology, Electrophysiology, Toxicity Protocols & Perioperative Guidelines"
   - "ESC Guidelines for the Diagnosis and Management of Atrial Fibrillation"

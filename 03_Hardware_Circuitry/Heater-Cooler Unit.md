@@ -8,7 +8,7 @@ tags:
   - hardware
   - circuitry
   - infection-control
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "STS/SCA/AmSECT Clinical Practice Guidelines for Temperature Management During Cardiopulmonary Bypass (2015)"
@@ -22,7 +22,7 @@ sources:
 - **Extracorporeal thermal regulation console** that circulates temperature-controlled water through closed tubing loops to the **integrated heat exchanger** of the [[Hollow-Fiber Membrane Oxygenator]] (or [[Polymethylpentene Oxygenator]]), the **cardioplegia heat exchanger**, and optional patient warming/cooling blankets.
 - **Operating Principle:** Uses countercurrent water-to-blood thermal transfer across high-conductivity stainless steel, aluminum, or polymer-coated heat-exchanger coils/plates (blood and water remain strictly separated by the metallic/polymer barrier).
 - **Primary Clinical Roles:**
-  - Induce controlled systemic hypothermia ([[Hypothermia Physiology]], [[Hypothermia Physiology]]) and [[Deep Hypothermic Circulatory Arrest]] (DHCA) to lower cerebral and myocardial metabolic demand ($Q_{10}$ effect).
+  - Induce controlled systemic hypothermia ([[Hypothermia Physiology]]) and [[Deep Hypothermic Circulatory Arrest]] (DHCA) to lower cerebral and myocardial metabolic demand ([[Q10 Temperature Coefficient]]).
   - Execute controlled, neuroprotective rewarming ([[Rewarming Protocol]]) prior to [[Weaning and Separation from CPB]].
   - Deliver cold ($4\text{--}8^\circ\text{C}$) or warm ($37^\circ\text{C}$, [[Hot Shot Terminal Reperfusion]]) cardioplegia solutions via an independent cardioplegia water circuit.
 - **System Architectures:**

@@ -7,7 +7,7 @@ tags:
   - class-ii
   - beta-blockers
   - poaf
-status: draft
+status: verified
 sources:
   - "Cardiac Surgery Antiarrhythmic Compendium: Pharmacology, Electrophysiology, Toxicity Protocols & Perioperative Guidelines"
 ---

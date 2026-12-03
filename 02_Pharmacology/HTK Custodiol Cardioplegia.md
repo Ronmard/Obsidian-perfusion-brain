@@ -7,7 +7,7 @@ tags:
   - myocardial-protection
   - intracellular-cardioplegia
   - hyponatremia
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Hensley's Practical Approach to Cardiothoracic Anesthesia, 6th Ed."
@@ -21,7 +21,7 @@ sources:
 - **HTK Custodiol (Bretschneider's Solution):** A pure **crystalloid**, **intracellular-type**, **low-sodium / low-calcium** cardioplegia and multi-organ preservation solution (**Histidine–Tryptophan–Ketoglutarate**) that provides **single-dose myocardial protection for up to $2\text{--}3\text{ hours}$**.
 - **Mechanism of Action (Polarized / Low-$\text{Na}^+$ Arrest):**
   - Unlike extracellular depolarizing high-$\text{K}^+$ solutions (**[[Del Nido Cardioplegia]]**, **[[Buckberg Cardioplegia]]**), HTK has an **intracellular-like low $\text{Na}^+$ ($15\text{ mmol/L}$)** and **trace $\text{Ca}^{2+}$ ($0.015\text{ mmol/L}$)** with only modest $\text{K}^+$ ($9\text{--}10\text{ mmol/L}$).
-  - Depleting extracellular $\text{Na}^+$ abolishes the transmembrane $\text{Na}^+$ gradient required for **Phase 0 rapid depolarization** of the cardiac action potential, arresting the myocardium in **diastole** near resting membrane potential (**polarized / hyperpolarized arrest**), which minimizes basal ATP consumption and prevents $\text{Na}^+/\text{Ca}^{2+}$ exchanger–mediated $\text{Ca}^{2+}$ overload.
+  - Depleting extracellular $\text{Na}^+$ abolishes the transmembrane $\text{Na}^+$ gradient required for **Phase 0 rapid depolarization** of the cardiac action potential, arresting the myocardium in **diastole** near resting membrane potential (**polarized arrest**), which minimizes basal ATP consumption and prevents $\text{Na}^+/\text{Ca}^{2+}$ exchanger–mediated $\text{Ca}^{2+}$ overload.
   - **Core Organic Components (HTK):**
     - **Histidine ($198\text{ mmol/L}$ total):** Potent imidazole buffer that neutralizes anaerobic $\text{H}^+$ accumulation, sustaining anaerobic glycolysis and high-energy phosphate (ATP) stores during prolonged ischemia.
     - **Tryptophan ($2\text{ mmol/L}$):** Cell membrane stabilizer and antioxidant.

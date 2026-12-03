@@ -6,7 +6,7 @@ tags:
   - cardioplegia
   - myocardial-protection
   - antiarrhythmic
-status: draft
+status: verified
 sources:
   - "Matte GS, del Nido PJ. History and Use of del Nido Cardioplegia Solution at Boston Children's Hospital (J Extra Corpor Technol, 2012)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."

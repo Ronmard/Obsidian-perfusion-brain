@@ -6,7 +6,7 @@ tags:
   - nmba
   - malignant-hyperthermia
   - hyperkalemia
-status: draft
+status: verified
 sources:
   - "Hensley's Practical Approach to Cardiothoracic Anesthesia, 6th Ed."
   - "MHAUS (Malignant Hyperthermia Association of the United States) — Acute MH Crisis Management Protocol"

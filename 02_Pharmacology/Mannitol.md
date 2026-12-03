@@ -7,7 +7,7 @@ tags:
   - myocardial-protection
   - diuretic
   - priming
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Matte GS, del Nido PJ. History and Use of del Nido Cardioplegia Solution at Boston Children's Hospital (J Extra Corpor Technol, 2012)"
@@ -29,7 +29,7 @@ sources:
   - $20\%$ Mannitol ($200\text{ g/L}$) $\approx 1{,}098\text{ mOsm/L}$.
   - $25\%$ Mannitol ($250\text{ g/L}$) $\approx 1{,}372\text{ mOsm/L}$.
 - **Safety Threshold:**
-  - Keep **serum osmolality $< 320\text{ mOsm/kg}$** (osmolal gap $< 20\text{--}55\text{ mOsm/kg}$) to minimize risk of osmotic nephrosis and acute tubular injury.
+  - Keep **serum osmolality $< 320\text{ mOsm/kg}$** and **osmolal gap $< 20\text{ mOsm/kg}$** (risk of osmotic nephrosis and acute tubular injury rises sharply when osmolal gap exceeds $55\text{ mOsm/kg}$).
 - **CPB & Systemic Dosing:**
   - **Adult CPB Prime ([[Circuit Priming and Debubbling]]):** $12.5\text{--}25\text{ g}$ ($0.25\text{--}0.5\text{ g/kg}$; commonly $50\text{--}100\text{ mL}$ of $25\%$ mannitol).
   - **Pediatric CPB Prime ([[Pediatric and Neonatal CPB]]):** $0.25\text{--}0.5\text{ g/kg}$ (max $12.5\text{--}25\text{ g}$).

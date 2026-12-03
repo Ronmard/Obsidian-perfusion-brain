@@ -9,7 +9,7 @@ tags:
   - ecls
   - hardware
   - circuitry
-status: draft
+status: verified
 sources:
   - "ELSO Red Book: Extracorporeal Life Support, 6th Ed."
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."

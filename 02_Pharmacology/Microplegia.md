@@ -6,11 +6,11 @@ tags:
   - cardioplegia
   - myocardial-protection
   - blood-conservation
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Hensley's Practical Approach to Cardiothoracic Anesthesia, 6th Ed."
-  - "Menascé P, et al. Microplegia: a new concept of myocardial protection. J Thorac Cardiovasc Surg. 1996."
+  - "Menasché P. Blood cardioplegia: do we still need to dilute? Ann Thorac Surg. 1996;62(4):957-960."
   - "Gong B, et al. Microplegia versus standard blood cardioplegia in cardiac surgery: systematic review and meta-analysis. Perfusion. 2015."
 ---
 
@@ -39,7 +39,7 @@ sources:
     - Delivered $[\text{K}^+]$: **$8\text{--}12\text{ mEq/L}$** every **$15\text{--}20\text{ minutes}$** (or $40\text{--}60\text{ minutes}$ with lidocaine-modified "del Nido microplegia" protocols) at $200\text{--}300\text{ mL/min}$ for $1\text{--}2\text{ min}$ ($\sim 300\text{--}500\text{ mL}$).
   - **Temperature:** Cold ($4\text{--}10^\circ\text{C}$), tepid ($28\text{--}32^\circ\text{C}$), or normothermic ($35\text{--}37^\circ\text{C}$ for continuous warm blood cardioplegia or [[Hot Shot Terminal Reperfusion]]).
 - **Delivery Pressure Limits:**
-  - **Antegrade (aortic root):** **$60\text{--}100\text{ mmHg}$** line/root pressure (never exceed $120\text{--}150\text{ mmHg}$ to avoid endothelial/ostial injury).
+  - **Antegrade (aortic root):** **$60\text{--}100\text{ mmHg}$** aortic root pressure (never exceed $120\text{ mmHg}$ at the root to avoid endothelial/ostial injury; upstream system/line pressure may reach $150\text{--}250\text{ mmHg}$ due to cold blood viscosity and cannula resistance).
   - **Retrograde (coronary sinus):** **$30\text{--}45\text{ mmHg}$** (strict ceiling **$\le 50\text{ mmHg}$** to prevent coronary sinus rupture or intramyocardial hemorrhage; see [[Coronary Sinus & Cardiac Venous Anatomy]]).
 
 ## Pearls & Pitfalls

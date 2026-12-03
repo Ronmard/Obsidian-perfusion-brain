@@ -8,7 +8,7 @@ tags:
   - circuitry
   - ecmo
   - non-occlusive
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "ELSO Red Book: Extracorporeal Life Support, 6th Ed."
@@ -22,7 +22,7 @@ sources:
 - **Non-occlusive, kinetic blood pump** that accelerates blood via a magnetically coupled spinning rotor (either a **constrained-vortex** cone or a **vaned impeller**), converting rotational kinetic energy into pressure head and forward flow.
 - **Bearing Architectures:**
   - **Magnetically Levitated (Bearingless):** Impeller floats in a magnetic field with zero mechanical contact (e.g., [[CentriMag]]), minimizing heat generation, shear stress, and thrombosis for prolonged support.
-  - **Single-Point / Ceramic-Sapphire Pivot Bearing:** Low-friction pivot designs (e.g., Affinity CP, Revolution, Rotaflow) widely used for routine adult CPB and ECLS.
+  - **Pivot Bearing (Single-Point Sapphire or Ceramic/Polymer):** Low-friction pivot designs — e.g., single-point sapphire bearing (Rotaflow) or ceramic/polymer pivot bearings (Affinity CP, Revolution) — widely used for routine adult CPB and ECLS.
 - **Clinical Roles:**
   - Primary systemic arterial pump in most adult CPB centers.
   - Standard pump for [[Veno-Arterial ECMO Circuit]], [[Veno-Venous ECMO Circuit]], [[Kinetic-Assisted Venous Drainage]] (KAVD), and [[Left Heart Bypass]] due to zero tubing spallation and lower [[Hemolysis on CPB]] during prolonged runs.

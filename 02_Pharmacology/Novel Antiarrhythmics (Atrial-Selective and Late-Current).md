@@ -7,7 +7,7 @@ tags:
   - novel-antiarrhythmics
   - atrial-selective
   - poaf
-status: draft
+status: verified
 sources:
   - "Cardiac Surgery Antiarrhythmic Compendium: Pharmacology, Electrophysiology, Toxicity Protocols & Perioperative Guidelines"
 ---
@@ -34,8 +34,8 @@ sources:
   - **Elimination Half-Life:** $t_{1/2} = 2\text{--}3\text{ h}$ (extensive metabolizers).
   - **Strict Hemodynamic Exclusions:** **$\text{SBP} < 100\text{ mmHg}$**, severe aortic stenosis, NYHA Class III/IV heart failure, or ACS within $30\text{ days}$.
 - **[[Ranolazine]] Safety & Pharmacokinetic Benchmarks:**
-  - **QTc Stopping Threshold:**
-    $$\text{QTc} > 500\text{ ms} \implies \text{Discontinue [[Ranolazine]]}$$
+  - **QTc Stopping Threshold ([[Ranolazine]]):**
+    $$\text{QTc} > 500\text{ ms} \implies \text{Discontinue Ranolazine}$$
   - **Typical QTc Effect:** Mild dose-dependent prolongation of $\approx 6\text{ ms}$ without increasing transmural dispersion of repolarization.
   - **Elimination Half-Life:** $t_{1/2} \approx 7\text{ h}$ (hepatic CYP3A4 metabolism).
 

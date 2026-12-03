@@ -8,7 +8,7 @@ tags:
   - analgesia
   - eras-cardiac
   - cpb-kinetics
-status: draft
+status: verified
 sources:
   - "Cardiac Anesthesia Pharmacology Compendium: Induction, Volatile Cardioprotection, Opioids, NMBAs, CPB Kinetics & ERAS Cardiac"
   - "ERAS Cardiac Society Guidelines for Perioperative Care in Cardiac Surgery"

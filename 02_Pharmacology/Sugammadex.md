@@ -7,7 +7,7 @@ tags:
   - cyclodextrin
   - fast-track-extubation
   - eras-cardiac
-status: draft
+status: verified
 sources:
   - "Cardiac Anesthesia Pharmacology Compendium: Induction, Volatile Cardioprotection, Opioids, NMBAs, CPB Kinetics & ERAS Cardiac"
   - "2023 ASA Practice Guidelines for Monitoring and Antagonism of Neuromuscular Blockade (Thilen et al., Anesthesiology)"

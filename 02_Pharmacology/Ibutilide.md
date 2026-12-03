@@ -7,7 +7,7 @@ tags:
   - class-iii
   - potassium-channel-blockers
   - poaf
-status: draft
+status: verified
 sources:
   - "Cardiac Surgery Antiarrhythmic Compendium: Pharmacology, Electrophysiology, Toxicity Protocols & Perioperative Guidelines"
   - "AHA/ACC/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation"
@@ -22,7 +22,8 @@ sources:
 
 ## Clinical Targets & Formulas
 - **Acute Conversion Dosing:**
-  - **$1\text{ mg}$ IV infused over $10\text{ min}$** (for acute post-op atrial flutter or AF).
+  - **Patients $\ge 60\text{ kg}$:** **$1\text{ mg}$ IV infused over $10\text{ min}$** (may repeat once $10\text{ min}$ after completion if arrhythmia persists).
+  - **Patients $< 60\text{ kg}$:** **$0.01\text{ mg/kg}$ IV infused over $10\text{ min}$** (may repeat once after $10\text{ min}$).
 - **ECG Monitoring Signature:**
   - **Marked QTc prolongation** ($\uparrow\uparrow\text{QTc}$); **no effect on PR or QRS duration**.
 - **Mandatory Torsades de Pointes (TdP) Prophylaxis & Rescue Protocol:**

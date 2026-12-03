@@ -7,7 +7,7 @@ tags:
   - class-i
   - class-ic
   - sodium-channel-blockers
-status: draft
+status: verified
 sources:
   - "Cardiac Surgery Antiarrhythmic Compendium: Pharmacology, Electrophysiology, Toxicity Protocols & Perioperative Guidelines"
   - "CAST Investigators. Preliminary Report: Effect of Encainide and Flecainide on Mortality in a Randomized Trial of Arrhythmia Suppression After Myocardial Infarction (NEJM 1989)"
@@ -25,8 +25,8 @@ sources:
   - **Markedly widens QRS** ($\uparrow\uparrow\text{QRS}$) and **prolongs PR** ($\uparrow\text{PR}$); minimal true QTc prolongation (any apparent QTc rise is QRS-driven).
 - **Toxicity & Rescue Protocol:**
   - **Toxicities:** Proarrhythmia (**incessant VT**), **1:1 atrial flutter conduction**, and **negative inotropy**.
-  - **First-Line Rescue (Wide-QRS / Proarrhythmia):**
-    $$\text{IV [[Sodium Bicarbonate]] bolus: } 1\text{--}2\text{ mEq/kg}$$
+  - **First-Line Rescue (Wide-QRS / Proarrhythmia — IV [[Sodium Bicarbonate]]):**
+    $$\text{IV NaHCO}_3\text{ bolus: } 1\text{--}2\text{ mEq/kg}$$
     *(Narrows QRS by increasing extracellular $\text{Na}^+$ gradient and alkalinizing serum to accelerate channel dissociation.)*
   - **Adjunctive Rescue:** **Overdrive pacing** for incessant ventricular arrhythmias; always co-administer an **AV nodal blocker** ([[Class II Antiarrhythmics (Beta-Blockers)]] or [[Class IV Antiarrhythmics (Non-Dihydropyridine CCBs)]]) during outpatient AF use to prevent 1:1 atrial flutter.
 

@@ -6,7 +6,7 @@ tags:
   - antiarrhythmics
   - class-iv
   - calcium-channel-blockers
-status: draft
+status: verified
 sources:
   - "Cardiac Surgery Antiarrhythmic Compendium: Pharmacology, Electrophysiology, Toxicity Protocols & Perioperative Guidelines"
   - "AHA/ACC/HRS Guideline for Management of Patients With Supraventricular Tachycardia"

@@ -7,7 +7,7 @@ tags:
   - myocardial-protection
   - acid-base
   - electrolytes
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Matte GS, del Nido PJ. History and Use of del Nido Cardioplegia Solution at Boston Children's Hospital (J Extra Corpor Technol, 2012)"

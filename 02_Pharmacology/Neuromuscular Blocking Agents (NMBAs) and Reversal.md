@@ -8,7 +8,7 @@ tags:
   - neuromuscular-blockade
   - reversal
   - fast-track
-status: draft
+status: verified
 sources:
   - "Cardiac Anesthesia Pharmacology Compendium: Induction, Volatile Cardioprotection, Opioids, NMBAs, CPB Kinetics & ERAS Cardiac"
   - "ASA Practice Guidelines for Monitoring and Antagonism of Neuromuscular Blockade"

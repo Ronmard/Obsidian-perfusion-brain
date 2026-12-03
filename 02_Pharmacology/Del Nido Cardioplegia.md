@@ -5,7 +5,7 @@ tags:
   - abcp
   - cardioplegia
   - myocardial-protection
-status: draft
+status: verified
 sources:
   - "Matte GS, del Nido PJ. History and Use of del Nido Cardioplegia Solution at Boston Children's Hospital (J Extra Corpor Technol, 2012)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
@@ -33,7 +33,7 @@ sources:
   - [[Magnesium Sulfate]] $50\%$: $2\text{ g}$ ($4\text{ mL}$)
   - [[Mannitol]] $20\%$: $3.26\text{ g}$ ($16.3\text{ mL}$)
   - [[Sodium Bicarbonate]] $8.4\%$: $13\text{ mEq}$ ($13\text{ mL}$)
-  - *Final delivered $[\text{K}^+]$ (after 1:4 blood dilution):* $\approx 21\text{--}24\text{ mEq/L}$; *Final $[\text{Ca}^{2+}]$:* $\approx 0.2\text{--}0.4\text{ mmol/L}$ (trace, from blood).
+  - *Final delivered $[\text{K}^+]$ (after 1:4 blood dilution, including $5\text{ mEq/L}$ $\text{K}^+$ in Plasma-Lyte A $\to \approx 29\text{ mEq/L}$ base):* $\approx 21\text{--}24\text{ mEq/L}$; *Final $[\text{Ca}^{2+}]$:* $\approx 0.2\text{--}0.4\text{ mmol/L}$ (trace, from blood).
 - **Induction Dose & Delivery Targets:**
   - **Pediatric:** $20\text{ mL/kg}$ (max single induction dose $1{,}000\text{ mL}$).
   - **Adult:** $1{,}000\text{ mL}$ single induction dose (typically $15\text{--}20\text{ mL/kg}$).

@@ -6,7 +6,7 @@ tags:
   - induction-agent
   - sedative-hypnotic
   - cardiac-anesthesia
-status: draft
+status: verified
 sources:
   - "Cardiac Anesthesia Pharmacology Compendium: Induction, Volatile Cardioprotection, Opioids, NMBAs, CPB Kinetics & ERAS Cardiac"
   - "Kaplan's Cardiac Anesthesia"

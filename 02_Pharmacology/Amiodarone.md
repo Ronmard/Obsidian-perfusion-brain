@@ -7,7 +7,7 @@ tags:
   - class-iii
   - potassium-channel-blockers
   - poaf
-status: draft
+status: verified
 sources:
   - "Cardiac Surgery Antiarrhythmic Compendium: Pharmacology, Electrophysiology, Toxicity Protocols & Perioperative Guidelines"
   - "AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death"
@@ -22,7 +22,8 @@ sources:
 
 ## Clinical Targets & Formulas
 - **Acute Intravenous Dosing:**
-  - **Shock-Refractory VT/VF:** **$150\text{--}300\text{ mg}$ IV** (administer via **central venous line**).
+  - **Pulseless Shock-Refractory VT/VF (ACLS):** **$300\text{ mg}$ IV/IO** first bolus, followed by **$150\text{ mg}$ IV/IO** second dose if needed.
+  - **Perfusing / Stable VT (or Acute POAF Loading):** **$150\text{ mg}$ IV over $10\text{ min}$** (administer via **central venous line** whenever possible to prevent severe peripheral phlebitis).
 - **ECG Monitoring Signature:**
   - Prolongs **PR**, **QRS**, and **QTc** intervals, yet carries a **markedly low incidence of Torsades de Pointes ($< 1\%$)** due to **uniform transmural repolarization**.
 - **Pharmacokinetics & Drug Interactions:**

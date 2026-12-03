@@ -7,7 +7,7 @@ tags:
   - antidote
   - rescue
   - inotrope
-status: draft
+status: verified
 sources:
   - "Cardiac Surgery Antiarrhythmic Compendium: Pharmacology, Electrophysiology, Toxicity Protocols & Perioperative Guidelines"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
@@ -20,7 +20,7 @@ sources:
 - **Mechanism of Action:** Directly increases extracellular **ionized calcium ($\text{Ca}^{2+}$)** concentration (see [[Calcium Homeostasis]]):
   - **Myocardial & Vascular Effect:** Enhances excitation–contraction coupling (myofilament $\text{Ca}^{2+}$ binding) and arteriolar smooth muscle tone, transiently increasing myocardial contractility and [[Systemic Vascular Resistance]].
   - **Antidote Mechanisms:** Competitively overcomes L-type $\text{Ca}^{2+}$ channel blockade ([[Diltiazem]], [[Verapamil]]) and $\text{Mg}^{2+}$ antagonism ([[Magnesium Sulfate]]), and raises the cardiac **threshold potential** to stabilize the sarcolemma against hyperkalemic depolarization without lowering serum $\text{K}^+$.
-- **Comparison vs. Calcium Gluconate:** $10\%$ **calcium chloride** delivers **$3\times$ more elemental $\text{Ca}^{2+}$** per gram than $10\%$ calcium gluconate ($272\text{ mg}$ vs. $93\text{ mg}$ per $1\text{ g}$ / $10\text{ mL}$ ampule) and dissociates immediately without requiring hepatic metabolism, making it preferred via **central line or CPB reservoir** during acute resuscitation.
+- **Comparison vs. Calcium Gluconate:** $10\%$ **calcium chloride** delivers **$3\times$ more elemental $\text{Ca}^{2+}$** per gram than $10\%$ calcium gluconate ($272\text{ mg}$ vs. $93\text{ mg}$ per $1\text{ g}$ / $10\text{ mL}$ ampule). Both salts dissociate immediately in plasma and raise $\text{iCa}^{2+}$ equivalently at equimolar elemental calcium doses (only the gluconate *anion* is hepatically cleared), but $\text{CaCl}_2$'s $3\times$ higher elemental $\text{Ca}^{2+}$ concentration per mL makes it preferred via **central line or CPB reservoir** during acute resuscitation.
 
 ## Clinical Targets & Formulas
 - **Elemental Calcium Equivalence ($10\%$ Solutions, $1\text{ g} = 10\text{ mL}$):**

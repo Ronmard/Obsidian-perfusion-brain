@@ -7,7 +7,7 @@ tags:
   - sirs
   - vasoplegia
   - steroids
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "DECS Trial: Dieleman et al., Intraoperative High-Dose Dexamethasone for Cardiac Surgery (JAMA, 2012)"

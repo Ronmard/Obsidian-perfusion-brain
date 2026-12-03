@@ -7,7 +7,7 @@ tags:
   - class-iv
   - calcium-channel-blockers
   - poaf
-status: draft
+status: verified
 sources:
   - "Cardiac Surgery Antiarrhythmic Compendium: Pharmacology, Electrophysiology, Toxicity Protocols & Perioperative Guidelines"
   - "AHA/ACC/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation"
@@ -29,8 +29,8 @@ sources:
 | **[[Verapamil]]** (Phenylalkylamine, IV/PO) | Potent cardiac L-type $\text{Ca}^{2+}$ antagonist (SA/AV node & ventricular myocytes) | Marked $\uparrow$ PR & AV nodal slowing; minimal QRS/QTc change | Hepatic metabolism | SVT / preserved-EF rate control only; **contraindicated** in LV systolic dysfunction or with IV $\beta$-blockers | Severe hypotension, complete heart block, cardiogenic shock.<br>**Rescue:** IV calcium, [[Glucagon]], high-dose [[Insulin]], atropine/pacing |
 
 ## Clinical Targets & Formulas
-- **LVEF Safety Cutoff:**
-  $$\text{LVEF} < 40\% \text{ (HFrEF) or Cardiogenic Shock} \implies \text{Avoid Class IV CCBs ([[Diltiazem]] \& [[Verapamil]])}$$
+- **LVEF Safety Cutoff ([[Diltiazem]] & [[Verapamil]]):**
+  $$\text{LVEF} < 40\% \text{ (HFrEF) or Cardiogenic Shock} \implies \text{Avoid Class IV CCBs}$$
 - **Pharmacokinetics:**
   - **[[Diltiazem]]:** Hepatic **CYP3A4** metabolism; $t_{1/2} = 3\text{--}5\text{ h}$.
 - **CCB Toxicity / Overdose Rescue Protocol:**

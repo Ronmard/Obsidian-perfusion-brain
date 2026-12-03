@@ -7,7 +7,7 @@ tags:
   - myocardial-protection
   - electrolytes
   - antiarrhythmic
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Matte GS, del Nido PJ. History and Use of del Nido Cardioplegia Solution at Boston Children's Hospital (J Extra Corpor Technol, 2012)"
@@ -29,7 +29,7 @@ sources:
   $$1\text{ g MgSO}_4 \approx 8.1\text{ mEq Mg}^{2+} \approx 4.06\text{ mmol Mg}^{2+} \approx 98\text{ mg elemental Mg}^{2+}$$
   - Standard stock concentration: $50\%$ $\text{MgSO}_4 = 500\text{ mg/mL} \approx 4.06\text{ mEq/mL}$.
 - **Cardioplegia Formulations:**
-  - **[[Del Nido Cardioplegia]] Base:** $2\text{ g/L}$ ($4\text{ mL}$ of $50\%$ $\text{MgSO}_4$ per $1\text{ L}$ Plasma-Lyte A $\approx 16.2\text{ mEq/L}$ base; $\approx 13\text{ mEq/L}$ delivered after $1:4$ blood dilution).
+  - **[[Del Nido Cardioplegia]] Base:** $2\text{ g/L}$ ($4\text{ mL}$ of $50\%$ $\text{MgSO}_4$ added to $1\text{ L}$ Plasma-Lyte A $\approx 16.2\text{ mEq}$ added $+ 3\text{ mEq/L}$ in Plasma-Lyte A $\to \approx 18\text{ mEq/L}$ base; $\approx 14.5\text{--}15\text{ mEq/L}$ delivered after $1:4$ blood dilution).
   - **[[HTK Custodiol Cardioplegia]]:** $4\text{ mmol/L}$ (as $\text{MgCl}_2$).
   - **St. Thomas' No. 2 (Plegisol):** $16\text{ mmol/L}$ ($32\text{ mEq/L}$).
 - **Systemic CPB Targets & Dosing:**

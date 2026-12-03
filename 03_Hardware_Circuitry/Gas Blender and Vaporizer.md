@@ -9,7 +9,7 @@ tags:
   - hardware
   - circuitry
   - anesthesia
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
@@ -44,7 +44,7 @@ sources:
     - Initial adult CPB sweep: **$\approx 0.5:1\text{ to }1:1$** sweep-to-blood flow ratio (e.g., $2.5\text{--}4.0\text{ L/min}$ for $5\text{ L/min}$ blood flow), adjusted by [[Inline Blood Gas Monitor]] and ABGs to target **$P_aCO_2 = 35\text{--}45\text{ mmHg}$**.
 - **Vaporizer Output Relationship (Dalton's Law):**
   $$C_{\text{out}} = \frac{F_{\text{vc}} \cdot \left(\frac{P_{\text{vap}}}{P_{\text{atm}} - P_{\text{vap}}}\right)}{F_{\text{total}}}$$
-  where $P_{\text{vap}}$ is agent saturated vapor pressure at $20^\circ\text{C}$ (**$240\text{ mmHg}$** for [[Isoflurane]], **$160\text{ mmHg}$** for [[Sevoflurane]]), $P_{\text{atm}} = 760\text{ mmHg}$, and $F_{\text{vc}}$ is flow through the vaporizing chamber.
+  where $P_{\text{vap}}$ is agent saturated vapor pressure at $20^\circ\text{C}$ (**$240\text{ mmHg}$** for [[Isoflurane]], **$160\text{ mmHg}$** for [[Sevoflurane]]), $P_{\text{atm}} = 760\text{ mmHg}$, $F_{\text{vc}}$ is flow through the vaporizing chamber, and $F_{\text{total}}$ is total outlet gas flow ($F_{\text{bypass}} + F_{\text{vc}} + F_{\text{vap}}$).
   - Typical CPB maintenance: **$0.5\text{--}1.5\%$ [[Isoflurane]]** or **$1.0\text{--}2.0\%$ [[Sevoflurane]]** (titrated to BIS/sedation and [[Mean Arterial Pressure]]).
 - **Minimum Sweep Flow for Vaporizer Accuracy:**
   - Maintain sweep flow **$\ge 0.5\text{--}1.0\text{ L/min}$** (check manufacturer spec) for accurate vaporizer output; below $0.25\text{--}0.5\text{ L/min}$, delivered volatile concentration drops below the dial setting.

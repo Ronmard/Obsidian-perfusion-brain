@@ -6,7 +6,7 @@ tags:
   - benzodiazepine-reversal
   - cardiac-anesthesia
   - antidote
-status: draft
+status: verified
 sources:
   - "Kaplan's Cardiac Anesthesia, 8th Ed."
   - "Hensley's Practical Approach to Cardiothoracic Anesthesia, 6th Ed."

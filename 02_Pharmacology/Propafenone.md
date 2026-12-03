@@ -7,7 +7,7 @@ tags:
   - class-i
   - class-ic
   - sodium-channel-blockers
-status: draft
+status: verified
 sources:
   - "Cardiac Surgery Antiarrhythmic Compendium: Pharmacology, Electrophysiology, Toxicity Protocols & Perioperative Guidelines"
   - "AHA/ACC/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation"
@@ -25,8 +25,8 @@ sources:
   - **Markedly widens QRS** ($\uparrow\uparrow\text{QRS}$) and **prolongs PR** ($\uparrow\text{PR}$); minimal change in QTc unless driven by QRS widening.
 - **Toxicity & Rescue Protocol:**
   - **Toxicities:** Proarrhythmia (**incessant VT**), **1:1 atrial flutter conduction**, **negative inotropy**, and mild $\beta$-blockade–related bradycardia/bronchospasm.
-  - **First-Line Rescue (Wide-QRS / Proarrhythmia):**
-    $$\text{IV [[Sodium Bicarbonate]] bolus: } 1\text{--}2\text{ mEq/kg}$$
+  - **First-Line Rescue (Wide-QRS / Proarrhythmia — IV [[Sodium Bicarbonate]]):**
+    $$\text{IV NaHCO}_3\text{ bolus: } 1\text{--}2\text{ mEq/kg}$$
   - **Adjunctive Rescue:** **Overdrive pacing** for refractory proarrhythmia; co-administer an **AV nodal blocker** ([[Class II Antiarrhythmics (Beta-Blockers)]] or [[Class IV Antiarrhythmics (Non-Dihydropyridine CCBs)]]) during chronic AF therapy because propafenone's intrinsic $\beta$-blockade is often insufficient to guarantee AV nodal protection.
 
 ## Pearls & Pitfalls

@@ -7,7 +7,7 @@ tags:
   - myocardial-protection
   - antiarrhythmic
   - vasodilator
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Hensley's Practical Approach to Cardiothoracic Anesthesia, 6th Ed."
@@ -40,8 +40,8 @@ sources:
 ## Pearls & Pitfalls
 - **Hypersensitivity in Denervated Hearts (Heart Transplant):** Transplanted hearts exhibit marked $\text{A}_1$-receptor upregulation and denervation supersensitivity — standard $6\text{ mg}$ doses can cause prolonged, refractory asystole; reduce initial dose to **$1\text{--}3\text{ mg}$** (or avoid if pacing is unavailable).
 - **Dipyridamole & Methylxanthine Interactions:**
-  - **Dipyridamole** (nucleoside uptake inhibitor) markedly potentiates and prolongs adenosine's effect (reduce dose by $\ge 50\%$).
+  - **[[Dipyridamole]]** (nucleoside uptake inhibitor) markedly potentiates and prolongs adenosine's effect (reduce dose by $\ge 50\%$).
   - **Methylxanthines** (caffeine, theophylline, **[[Aminophylline]]**) competitively antagonize adenosine receptors, blunting arrest/SVT conversion—and **IV [[Aminophylline]]** serves as the specific rescue antidote for persistent adenosine-induced AV block, asystole, or bronchospasm.
-- **Bronchospasm & Pre-Excited AF (WPW) Contraindications:** $\text{A}_2/\text{A}_{2\text{B}}$-mediated mast cell degranulation can precipitate severe bronchospasm in asthma or severe COPD; also **avoid in pre-excited AF (WPW)** because AV nodal blockade can precipitate rapid accessory pathway conduction and VF.
+- **Bronchospasm & Pre-Excited AF (WPW) Contraindications:** $\text{A}_{2\text{B}}$-mediated mast cell degranulation and $\text{A}_1$-mediated airway smooth muscle/vagal activation can precipitate severe bronchospasm in asthma or severe COPD; also **avoid in pre-excited AF (WPW)** because AV nodal blockade can precipitate rapid accessory pathway conduction and VF.
 - **Systemic Hypotension & Coronary Steal:** When large cardioplegia doses enter the systemic venous return (e.g., high-volume [[Retrograde Cardioplegia Delivery]] or unvented root spillover), $\text{A}_2$-mediated vasodilation can cause transient drops in [[Mean Arterial Pressure]] and [[Systemic Vascular Resistance]]; in non-bypassed patients with multivessel stenosis, adenosine can induce coronary steal.
 - **Do Not Confuse With Standard Potassium Arrest Maintenance:** Because adenosine's $t_{1/2}$ is $< 10\text{ s}$, a single bolus accelerates induction of arrest but does **not** sustain arrest on its own unless paired with [[Potassium Chloride]], [[Lidocaine]], or continuous/repeat dosing.

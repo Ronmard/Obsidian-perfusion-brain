@@ -8,7 +8,7 @@ tags:
   - alpha-2-agonists
   - multimodal-analgesia
   - delirium-prevention
-status: draft
+status: verified
 sources:
   - "Cardiac Anesthesia Pharmacology Compendium: Induction, Volatile Cardioprotection, Opioids, NMBAs, CPB Kinetics & ERAS Cardiac"
   - "ERAS Cardiac Society Guidelines for Perioperative Care in Cardiac Surgery"

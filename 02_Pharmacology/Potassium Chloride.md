@@ -6,7 +6,7 @@ tags:
   - cardioplegia
   - myocardial-protection
   - electrolytes
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Hensley's Practical Approach to Cardiothoracic Anesthesia, 6th Ed."
@@ -30,7 +30,7 @@ sources:
 - **Delivered Cardioplegia $[\text{K}^+]$ Targets:**
   - **Induction (Arrest):** $20\text{--}30\text{ mEq/L}$ delivered (e.g., [[Buckberg Cardioplegia]] high-$\text{K}^+$ $20\text{--}24\text{ mEq/L}$; [[Del Nido Cardioplegia]] $26\text{ mEq/L}$ base $\to 21\text{--}24\text{ mEq/L}$ delivered; [[Microplegia]] $15\text{--}30\text{ mEq/L}$).
   - **Maintenance (Redose):** $8\text{--}12\text{ mEq/L}$ (in multi-dose blood cardioplegia such as [[Buckberg Cardioplegia]] or [[Microplegia]] to avoid systemic hyperkalemia).
-  - **Intracellular-Type Solutions:** [[HTK Custodiol Cardioplegia]] uses lower $[\text{K}^+]$ ($9\text{--}10\text{ mEq/L}$) combined with low $[\text{Na}^+]$ ($15\text{ mEq/L}$) for **hyperpolarizing/polarized arrest**.
+  - **Intracellular-Type Solutions:** [[HTK Custodiol Cardioplegia]] uses lower $[\text{K}^+]$ ($9\text{--}10\text{ mEq/L}$) combined with low $[\text{Na}^+]$ ($15\text{ mEq/L}$) for **polarized arrest**.
 - **Systemic CPB Targets & Dosing:**
   - **Target Serum $[\text{K}^+]$ on CPB:** $4.0\text{--}5.0\text{ mEq/L}$ ($4.5\text{--}5.0\text{ mEq/L}$ preferred prior to cross-clamp removal to suppress reperfusion ventricular arrhythmias).
   - **CPB Reservoir Replacement:** $10\text{--}20\text{ mEq}$ increments added to the [[Hard-Shell Venous Reservoir]] with active mixing; recheck via [[Inline Blood Gas Monitor]] or blood gas after $3\text{--}5\text{ min}$.

@@ -6,7 +6,7 @@ tags:
   - eras
   - ponv
   - qt-prolongation
-status: draft
+status: verified
 sources:
   - "Hensley's A Practical Approach to Cardiothoracic Anesthesia, 6th Ed."
   - "Engelman et al., Guidelines for Perioperative Care in Cardiac Surgery: Enhanced Recovery After Surgery (ERAS) Society Recommendations (JAMA Surg 2019)"

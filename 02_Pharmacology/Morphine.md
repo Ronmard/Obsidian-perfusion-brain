@@ -6,7 +6,7 @@ tags:
   - opioids
   - cardiac-anesthesia
   - analgesics
-status: draft
+status: verified
 sources:
   - "Kaplan's Cardiac Anesthesia, 8th Ed."
   - "Hensley's Practical Approach to Cardiothoracic Anesthesia, 6th Ed."
