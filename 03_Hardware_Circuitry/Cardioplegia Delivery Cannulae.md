@@ -9,7 +9,7 @@ tags:
   - coronary-sinus
   - hardware
   - circuitry
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
@@ -44,7 +44,7 @@ sources:
 - **Retrograde Coronary Sinus Delivery Targets:**
   - **Coronary Sinus Pressure ($P_{\text{CS}}$ via dedicated tip lumen):** Strictly maintain **$30\text{--}40\text{ mmHg}$**; **NEVER exceed $50\text{ mmHg}$** (risk of **coronary sinus rupture**, myocardial hemorrhage, and perivascular edema).
   - **Retrograde Flow Rate:** Typically **$150\text{--}250\text{ mL/min}$** (titrate flow to hold $P_{\text{CS}} = 30\text{--}40\text{ mmHg}$).
-  - **Zero-Reference Check:** Zero the $P_{\text{CS}}$ transducer at the **level of the right atrium** before insertion; upon seating in the coronary sinus, observe a **ventricularized / pulsatile waveform** ($10\text{--}20\text{ mmHg}$ with RA contraction/ventricular systole) that rises smoothly to **$30\text{--}40\text{ mmHg}$** once cardioplegia flow begins.
+  - **Zero-Reference & Placement Waveform Check:** Zero the $P_{\text{CS}}$ transducer at the **level of the right atrium** before insertion. **Prior to balloon inflation**, a properly seated coronary sinus cannula displays a **low-pressure atrial/venous waveform** ($\approx 5\text{--}10\text{ mmHg}$, matching RA/CVP) with dark desaturated blood ($SvO_2 \approx 20\text{--}35\%$); a **ventricularized waveform before balloon inflation indicates malposition into the right ventricle**. **Upon balloon inflation** (while the heart is beating), CS outflow occlusion produces a **ventricularized / pulsatile waveform** ($20\text{--}40\text{ mmHg}$) confirming an effective seal, which rises smoothly to **$30\text{--}40\text{ mmHg}$** once cardioplegia flow begins.
 
 ## Pearls & Pitfalls
 - **Coronary Sinus Rupture (Catastrophic Surgical Emergency):** Caused by forceful stylet insertion, balloon over-inflation, or delivering retrograde flow at **$P_{\text{CS}} > 50\text{ mmHg}$**. Suspect immediately if $P_{\text{CS}}$ **suddenly drops to $0\text{--}5\text{ mmHg}$** despite steady flow, or if dark blood wells up from the posterior atrioventricular groove—stop retrograde delivery immediately and alert the surgeon.

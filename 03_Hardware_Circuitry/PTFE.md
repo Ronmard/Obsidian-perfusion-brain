@@ -6,7 +6,7 @@ tags:
   - vascular-grafts
   - congenital-heart
   - hardware
-status: draft
+status: verified
 sources:
   - "Jonas, Comprehensive Surgical Management of Congenital Heart Disease, 2nd Ed."
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."

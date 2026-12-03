@@ -9,7 +9,7 @@ tags:
   - hardware
   - circuitry
   - aorta
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
@@ -24,7 +24,7 @@ sources:
 - **The Narrowest Point of the CPB Circuit:** Because the arterial cannula tip has the smallest internal diameter ($ID$) in the entire extracorporeal circuit, it accounts for the **majority of total arterial line resistance**, peak shear stress, and jet exit velocity (governed by [[Poiseuille Law and Cannula Pressure Drop]]).
 - **Major Cannula Designs:**
   - **Standard Straight / Curved-Tip End-Hole Cannulae:** Simple single end-hole design; curved/beveled tips allow easy insertion into the ascending aorta but produce a **focused, high-velocity jet** ("sandblasting" risk against atheromatous aortic wall).
-  - **Dispersion-Tip (Diffuser) Cannulae (e.g., EZ Glide, Select 3D, OptiSite):** Incorporate side-ports, internal baffles, or spiral flutes to **dissipate kinetic energy** and widen the exit plume, lowering peak exit jet velocity and reducing atheroembolism and endothelial shear injury.
+  - **Dispersion-Tip (Diffuser) Cannulae (e.g., EZ Glide, Select 3D, EOPA 3D, Soft-Flow):** Incorporate side-ports, internal baffles, or spiral flutes to **dissipate kinetic energy** and widen the exit plume, lowering peak exit jet velocity and reducing atheroembolism and endothelial shear injury.
   - **Wire-Reinforced (Armored) Flexible Cannulae:** Embedded stainless-steel coil prevents kinking during acute angulation, ideal for **peripheral cannulation** (femoral/axillary), [[Minimally Invasive and Robotic CPB]], and [[Veno-Arterial ECMO Circuit]].
   - **Pediatric / Neonatal Arterial Cannulae:** Thin-walled, short-tapered tips ($6\text{--}14\text{ Fr}$) engineered to maximize internal lumen-to-outer-diameter ratio and minimize pressure drop at low flows.
 - **Common Cannulation Sites & Trade-Offs:**

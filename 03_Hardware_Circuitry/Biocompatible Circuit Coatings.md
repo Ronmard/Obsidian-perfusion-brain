@@ -10,7 +10,7 @@ tags:
   - coagulation
   - hardware
   - circuitry
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "STS/SCA/AmSECT Clinical Practice Guidelines for Anticoagulation During Cardiopulmonary Bypass (2018)"
@@ -29,7 +29,8 @@ sources:
     - *Heparin-albumin / composite coatings (e.g., Bioline, Trillium):* Combine immobilized heparin with albumin or hydrophilic polyethylene oxide (PEO) and sulfate groups to provide both thrombin inhibition and passive protein resistance.
     - *Ionically bound heparin (e.g., Duraflo II):* Electrostatically bound heparin; older generation with greater heparin leaching over prolonged runs.
   - **Biopassive (Non-Heparin / Biomimetic) Coatings:**
-    - *Phosphorylcholine (PC) (e.g., Phisio, Balance):* Zwitterionic polar headgroup mimicking the outer phospholipid bilayer of native erythrocyte and endothelial membranes; creates a hydrophilic barrier that suppresses fibrinogen adsorption and platelet GPIIb/IIIa adhesion.
+    - *Phosphorylcholine (PC) (e.g., Phisio):* Zwitterionic polar headgroup mimicking the outer phospholipid bilayer of native erythrocyte and endothelial membranes; creates a hydrophilic barrier that suppresses fibrinogen adsorption and platelet GPIIb/IIIa adhesion.
+    - *Hydrophilic PEO / Sulfonate Polymer (e.g., Balance):* Heparin-free biosurface combining hydrophilic polyethylene oxide (PEO) chains with negatively charged sulfonate groups (the non-heparin counterpart to Trillium) to repel plasma proteins and platelets.
     - *Poly(2-methoxyethyl acrylate) (PMEA) (e.g., Xcoating):* Amphiphilic polymer forming a hydrated "free-water" boundary layer that prevents plasma protein denaturation and reduces platelet/leukocyte activation.
     - *Albumin / Surface-Modifying Additives (SMA) (e.g., Safeline, Smart):* Hydrophilic–hydrophobic microdomains or synthetic albumin passivation that stabilize adsorbed albumin and inhibit complement/contact activation without heparin.
 - **Clinical Benefits:** Class IIa/IIb recommendation in STS/SCA/AmSECT guidelines to reduce inflammatory mediator release, preserve platelet count and function, decrease postoperative bleeding/transfusion requirements, and improve biocompatibility on prolonged CPB and [[Veno-Arterial ECMO Circuit]] / [[Veno-Venous ECMO Circuit]] runs.

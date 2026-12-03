@@ -6,7 +6,7 @@ tags:
   - heart-valves
   - anticoagulation
   - hardware
-status: draft
+status: verified
 sources:
   - "ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease (2020)"
   - "ESC/EACTS Guidelines for the Management of Valvular Heart Disease (2021)"
@@ -21,7 +21,7 @@ sources:
 - **Three Historical & Modern Valve Designs:**
   - **Bileaflet Pyrolytic Carbon (Current Standard — e.g., St. Jude Medical Regent, On-X, Carbomedics):** Two semicircular leaflets hinged within a rigid ring; lowest transvalvular gradient, central + lateral flow orifices, and lower thrombogenicity than older designs.
   - **Tilting-Disc (Monoleaflet — e.g., Björk-Shiley, Medtronic Hall):** Single circular disc pivoting on struts; eccentric major/minor orifice flow with higher stasis/thrombosis risk in the minor orifice.
-  - **Caged-Ball (Historical — e.g., Starr-Edwards):** Silastic/metallic ball within a 3- or 4-strut cage; highest hemodynamic profile, highest thromboembolic risk, and marked shear-induced **[[Hemolysis on CPB|intravascular hemolysis]]**.
+  - **Caged-Ball (Historical — e.g., Starr-Edwards):** Silastic/metallic ball within a 3- or 4-strut cage; highest structural profile and transvalvular gradient, highest thromboembolic risk, and marked shear-induced **[[Hemolysis on CPB|intravascular hemolysis]]**.
 - **Lifelong Anticoagulation Requirement:** **Vitamin K antagonist ([[Warfarin]])** is mandatory for all mechanical prostheses ([[Vitamin K Antagonists (VKA)]]); **direct oral anticoagulants ([[Dabigatran]] / [[Direct Factor Xa Inhibitors (DOACs)]]) are strictly CONTRAINDICATED** (RE-ALIGN trial demonstrated excess thromboembolic AND bleeding events with dabigatran).
 - **Perfusion & Surgical Implications:** Mechanical aortic valves prevent retrograde transvalvular LV decompression unless a [[Left Ventricular Vent]] is placed via the RSPV (or caution during [[Antegrade Cardioplegia Delivery]]/LV venting—never cross a mechanical aortic or mitral prosthesis with a catheter or vent!).
 
@@ -31,7 +31,7 @@ sources:
   - **Mechanical Aortic Valve + Risk Factors** (AFib, prior thromboembolism, LV dysfunction $EF < 35\%$, hypercoagulable state) **OR older-generation valve (caged-ball / tilting-disc):** Target **INR $3.0$ (range $2.5\text{--}3.5$)**.
   - **On-X Mechanical Aortic Valve (Low-Dose Protocol — PROACT Trial):** Standard INR $2.0\text{--}3.0$ for the first **$3\text{ months}$**, then **INR $1.5\text{--}2.0$** plus low-dose **[[Aspirin]] ($75\text{--}100\text{ mg/day}$)** in selected low-risk patients.
   - **Mechanical Mitral Valve (MVR) or Tricuspid Valve:** Target **INR $3.0$ (range $2.5\text{--}3.5$)** (higher stasis and lower flow velocity in the mitral/right-sided position).
-  - **Antiplatelet Adjunct:** Add **[[Aspirin]] $75\text{--}100\text{ mg/day}$** (if bleeding risk acceptable; ACC/AHA Class IIa/IIb depending on indication and concurrent CAD).
+  - **Antiplatelet Adjunct:** Low-dose **[[Aspirin]] $75\text{--}100\text{ mg/day}$** may be considered in addition to VKA when an antiplatelet indication exists and bleeding risk is low (**ACC/AHA 2020 Class IIb**, downgraded from 2014 Class I; mandatory for the low-INR On-X protocol).
 - **Perioperative Anticoagulation & Bridging Targets:**
   - **Preoperative Warfarin Hold:** Stop [[Warfarin]] **$4\text{--}5\text{ days}$** before elective surgery to achieve **INR $< 1.5$**.
   - **Bridging Indications:** **Mandatory** with therapeutic **[[Unfractionated Heparin]]** (aPTT $1.5\text{--}2.5\times$ baseline) or **[[Low-Molecular-Weight Heparins (LMWH)]]** for **mitral mechanical valves**, **older-generation AVR**, or **bileaflet AVR with risk factors** (AFib, prior stroke/TIA, hypercoagulable state); low-risk bileaflet AVR generally does **not** require bridging.

@@ -6,7 +6,7 @@ tags:
   - blood-conservation
   - hemolysis
   - hardware
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "STS/SCA/AmSECT/SABM Update to the Clinical Practice Guidelines on Patient Blood Management (2021)"
@@ -21,7 +21,7 @@ sources:
 - **Shed Blood Pathophysiology (Air–Blood Interface):** Simultaneous aspiration of air and blood creates high-shear turbulence, foaming, and **complement/leukocyte/platelet activation**, driving [[Hemolysis on CPB]], [[Platelet Physiology and Dysfunction]], **lipid/fat microemboli**, and [[Cardiopulmonary Bypass SIRS & Hemodilution|SIRS]] (far more damaging than the [[Left Ventricular Vent]] when fluid-filled).
 - **Cardiotomy Filtration & Defoaming:** Return passes through a polyurethane foam **defoamer** (typically coated with silicone antifoam) and a **depth/screen cardiotomy filter ($20\text{--}40\ \mu\text{m}$)** inside the [[Hard-Shell Venous Reservoir]] before mixing with systemic venous blood (further protected downstream by the [[Arterial Line Filter]]).
 - **Cardiotomy Suction vs. [[Left Ventricular Vent]]:** Cardiotomy suction scavenges open pericardial/mediastinal shed blood (exposed to tissue factor, fat, bone wax, and room air), whereas a vent decompresses closed cardiac chambers or the aortic root—though both share identical backward-loading air-embolism risks if unvalved.
-- **Cardiotomy Suction vs. [[Autotransfusion Cell Saver]]:** Direct cardiotomy suction preserves plasma proteins, platelets, and clotting factors (with minimal volume loss during massive hemorrhage), whereas cell salvage washes RBCs and discards plasma, platelets, free hemoglobin, activated cytokines, and **fat/lipid microemboli** (STS/SCA/AmSECT Class I/IIa recommendation to process shed pericardial blood via cell saver when feasible, especially low-volume or lipid-rich blood).
+- **Cardiotomy Suction vs. [[Autotransfusion Cell Saver]]:** Direct cardiotomy suction preserves plasma proteins, platelets, and clotting factors (with minimal volume loss during massive hemorrhage), whereas cell salvage washes RBCs and discards plasma, platelets, free hemoglobin, activated cytokines, and **fat/lipid microemboli** (2021 STS/SCA/AmSECT/SABM PBM guidelines: **Class I** for routine red cell salvage; **Class IIb** for processing shed pericardial/cardiotomy blood via cell saver instead of direct cardiotomy return, balancing lipid/cytokine removal against coagulation factor depletion during high-volume bleeding).
 
 ## Clinical Targets & Formulas
 - **Roller Pump Occlusion Setting:**

@@ -11,7 +11,7 @@ tags:
   - hemolysis
   - hardware
   - circuitry
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Mongero & Beck, On Bypass: Advanced Perfusion Techniques"
@@ -46,7 +46,7 @@ sources:
 - **Clinical Pressure Drop & Viscosity Benchmarks:**
   - **Arterial Cannula $\Delta P$:** Target **$< 100\text{ mmHg}$** at full calculated CPB flow ($CI = 2.2\text{--}2.4\text{ L/min/m}^2$).
   - **Total Systemic Arterial Line Pressure ([[Line Pressure Transducer]]):** Maintain **$< 250\text{--}300\text{ mmHg}$** (alarm/servo-cutoff typically **$300\text{ mmHg}$**).
-  - **Venous Siphon Driving Gradient:** $1\text{ cm H}_2\text{O} = 0.735\text{ mmHg}$ (typical $50\text{--}70\text{ cm}$ table-to-reservoir drop $\approx 37\text{--}51\text{ mmHg}$). If using [[Vacuum-Assisted Venous Drainage]] (VAVD), keep vacuum **$\ge -40\text{ to } -60\text{ mmHg}$** (avoid $> -80\text{ mmHg}$).
+  - **Venous Siphon Driving Gradient:** $1\text{ cm H}_2\text{O} = 0.735\text{ mmHg}$ (typical $50\text{--}70\text{ cm}$ table-to-reservoir drop $\approx 37\text{--}51\text{ mmHg}$). If using [[Vacuum-Assisted Venous Drainage]] (VAVD), target **$-20\text{ to }-40\text{ mmHg}$** and avoid exceeding **$-60\text{ to }-80\text{ mmHg}$** of negative pressure.
   - **Temperature & Hematocrit Effect on Viscosity ($\eta$):** Whole blood $\eta \approx 3\text{--}4\text{ cP}$ at $37^\circ\text{C}$ ($Hct = 40\%$); **each $1^\circ\text{C}$ drop increases viscosity by $\approx 2\%$**, which is partially offset by CPB hemodilution ($Hct \approx 24\text{--}28\%$).
 
 ## Pearls & Pitfalls
