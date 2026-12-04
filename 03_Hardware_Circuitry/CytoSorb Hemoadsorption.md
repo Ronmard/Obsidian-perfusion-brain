@@ -10,7 +10,7 @@ tags:
   - doac
   - hardware
   - circuitry
-status: draft
+status: verified
 sources:
   - "Cardiac Surgery Antiplatelet Compendium: Pharmacology, Receptor Pathways, Reversal Strategies & Perioperative Guidelines"
   - "Cardiac Surgery Anticoagulation Compendium: Pharmacology, Pathway Intersections, Reversal Protocols & CPB Guidelines"

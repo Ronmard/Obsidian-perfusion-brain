@@ -10,7 +10,7 @@ tags:
   - servo-regulation
   - hardware
   - circuitry
-status: draft
+status: verified
 sources:
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
@@ -37,7 +37,7 @@ sources:
   $$v_{\text{line}} = \frac{Q}{\pi r^2} \qquad \text{and} \qquad d_{\text{stop}} = v_{\text{line}} \cdot t_{\text{response}}$$
   - **Clinical Benchmark:** At $Q = 5.0\text{ L/min}$ ($83.3\text{ mL/s}$) through $3/8\text{"}$ ID tubing ($A \approx 0.71\text{ cm}^2$), blood travels at **$v \approx 117\text{ cm/s}$ ($\approx 1.2\text{ m/s}$)**. Even a $0.3\text{ s}$ detection-plus-pump-coast-down delay advances an air bolus **$\approx 35\text{ cm}$** downstream—mandating detector placement near the pump/ALF outlet rather than near the patient.
 - **Detection Thresholds & Safety Requirements:**
-  - **Macro-Air Detection Threshold:** Typically **$\ge 300\text{--}500\ \mu\text{m}$** diameter (or $\ge 0.05\text{--}0.1\text{ mL}$ bolus) in adult $3/8\text{"}$ tubing; pediatric/neonatal inserts ($1/4\text{"}$ or $3/16\text{"}$) are calibrated tighter (**$\approx 200\text{--}300\ \mu\text{m}$**).
+  - **Macro-Air Detection Threshold:** Single-bubble diameter threshold is typically **$\ge 300\text{--}500\ \mu\text{m}$** in adult $3/8\text{"}$ tubing (pediatric/neonatal inserts for $1/4\text{"}$ or $3/16\text{"}$ tubing are calibrated tighter at **$\approx 200\text{--}300\ \mu\text{m}$**); systems with cumulative or gross-bolus alarms additionally trigger at **$\ge 0.05\text{--}0.1\text{ mL}$** ($50\text{--}100\ \mu\text{L}$) of total air.
   - **Servo-Interlock (Mandatory):** Must be actively **servo-regulated** to halt the arterial pump immediately upon alarm (and close an automatic arterial line clamp when paired with a [[Centrifugal Pump]]).
   - **Pre-Bypass Verification ([[Pre-Bypass Safety Checklist]]):** Confirm matching tubing-size insert, intact acoustic coupling, audible alarm, and **functional pump auto-stop** during wet recirculation prior to [[Initiation of Cardiopulmonary Bypass]].
 

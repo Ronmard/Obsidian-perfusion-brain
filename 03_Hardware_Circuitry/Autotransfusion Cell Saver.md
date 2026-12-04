@@ -9,7 +9,7 @@ tags:
   - centrifugation
   - hardware
   - circuitry
-status: draft
+status: verified
 sources:
   - "STS/SCA/AmSECT/SABM Update to the Clinical Practice Guidelines on Patient Blood Management (2021)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
@@ -38,13 +38,13 @@ sources:
   - **Heparinized Saline (Standard):** **$30{,}000\text{ IU}$ [[Unfractionated Heparin]] in $1{,}000\text{ mL}$ $0.9\%$ NaCl** ($30\text{ IU/mL}$), delivered at $\approx 15\text{ mL}$ per $100\text{ mL}$ collected blood ($\approx 1\text{:}7$ ratio).
   - **ACD-A (Citrate — Mandatory in [[Heparin-Induced Thrombocytopenia]] / [[HIT Management on CPB]]):** Titrated at **$1\text{:}7$ to $1\text{:}10$** anticoagulant-to-blood ratio.
 - **Operating Parameters & Final Product Benchmarks:**
-  - **Suction Vacuum:** Limit strictly to **$\le -100$ to $-150\text{ mmHg}$** (never $> -200\text{ mmHg}$) to prevent shear-induced RBC destruction and [[Hemolysis on CPB]].
+  - **Suction Vacuum:** Limit vacuum to **$-100$ to $-150\text{ mmHg}$** (never more negative than **$-200\text{ mmHg}$**) to prevent shear-induced RBC destruction and [[Hemolysis on CPB]].
   - **Wash Volume:** **$1{,}000\text{--}1{,}500\text{ mL}$** $0.9\%$ NaCl per $225\text{--}250\text{ mL}$ bowl (increase to **$1{,}500\text{--}2{,}000\text{ mL}$** for high-fat or heavily hemolyzed shed blood).
   - **Final Product Hematocrit:** **$50\text{--}65\%$** with preserved intracellular 2,3-DPG (maintaining normal $\text{P}_{50}$ on the [[Oxyhemoglobin Dissociation Curve]] vs. banked PRBCs).
   - **Expiration (AABB Standards):** Reinfuse within **$4\text{ hours}$** at room temperature (or **$24\text{ hours}$** if refrigerated at $1\text{--}6^\circ\text{C}$).
 
 ## Pearls & Pitfalls
-- **Dilutional Coagulopathy ("Salvaged Blood Syndrome"):** Washing strips **all platelets, fibrinogen, and clotting factors**. Large-volume reinfusion ($> 1{,}000\text{--}1{,}500\text{ mL}$ washed RBCs) causes dilutional coagulopathy—guide targeted replacement (FFP, platelets, [[Fibrinogen Concentrate]]) with [[Thromboelastography]] or [[Rotational Thromboelastometry]].
+- **Dilutional Coagulopathy vs. Salvaged Blood Syndrome:** Properly washed RBCs are stripped of **all platelets, fibrinogen, and clotting factors**, so large-volume reinfusion ($> 1{,}000\text{--}1{,}500\text{ mL}$ washed RBCs) produces **dilutional coagulopathy**—guide targeted replacement (FFP, platelets, [[Fibrinogen Concentrate]]) with [[Thromboelastography]] or [[Rotational Thromboelastometry]]. By contrast, classic **Salvaged Blood Syndrome** (Bull & Bull) is a **consumptive coagulopathy (DIC) and ARDS/capillary-leak syndrome** triggered by reinfusing *inadequately washed* (often partial-bowl) salvaged blood containing activated platelets/leukocytes, fibrin degradation products, and inflammatory mediators.
 - **Fatal Venous Air Embolism from Pressurized Reinfusion Bags:** Never apply a pressure infuser cuff to a primary cell-saver reinfusion bag while air remains in the bag or while it is still connected to the machine—air forced into the patient causes lethal air embolism. Always transfer to a secondary blood bag or evacuate 100% of air and disconnect before reinfusion.
 - **Partial Bowls Degrade Wash Quality:** Processing an under-filled Latham bowl produces low Hct ($< 35\%$) and poor washout of [[Unfractionated Heparin]], free hemoglobin, and fat particles—use a smaller bowl ($125\text{ mL}$) or concentrate mode when blood loss is modest.
 - **[[Jehovahs Witness Bloodless Perfusion]] Closed-Loop Requirement:** For patients who consent to autologous cell salvage only if continuity with their circulation is unbroken, maintain a **continuous closed circuit** from suction reservoir through the wash bowl to the IV reinfusion line without disconnecting the bag.

@@ -9,7 +9,7 @@ tags:
   - servo-regulation
   - hardware
   - circuitry
-status: draft
+status: verified
 sources:
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
@@ -49,7 +49,7 @@ sources:
     - **Antegrade** (measured at delivery line): typically **$150\text{--}250\text{ mmHg}$** (aortic root pressure target **$60\text{--}100\text{ mmHg}$**).
     - **Retrograde** (measured at [[Cardioplegia Delivery Cannulae]] tip in the coronary sinus): target **$25\text{--}40\text{ mmHg}$**; **never exceed $50\text{ mmHg}$** (risk of coronary sinus rupture).
   - **[[Vacuum-Assisted Venous Drainage]] (VAVD) Pressure:**
-    - Typical range: **$-20$ to $-40\text{ mmHg}$**; limit to **$\le -60\text{ mmHg}$** (with positive- and negative-pressure relief valves on the [[Hard-Shell Venous Reservoir]]).
+    - Typical range: **$-20$ to $-40\text{ mmHg}$**; do not exceed **$-60\text{ mmHg}$** vacuum (keep between $0$ and $-60\text{ mmHg}$, with positive- and negative-pressure relief valves on the [[Hard-Shell Venous Reservoir]]).
 - **Pre-Bypass Verification ([[Pre-Bypass Safety Checklist]]):**
   - Zero transducer to atmospheric pressure at the reference plane prior to [[Initiation of Cardiopulmonary Bypass]], confirm directional pressure response, and test active **servo-regulation** (pump slowdown/stop) at the high-pressure limit.
 

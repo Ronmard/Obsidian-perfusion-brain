@@ -11,7 +11,7 @@ tags:
   - blood-conservation
   - hardware
   - circuitry
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Mongero & Beck, On Bypass: Advanced Perfusion Techniques"

@@ -10,7 +10,7 @@ tags:
   - safety-devices
   - hardware
   - circuitry
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
@@ -42,7 +42,7 @@ sources:
   - **True Patient Flow Measurement:** Always place the **ultrasonic arterial flow probe distal** to the ALF purge line and all recirculation/hemoconcentrator shunts so displayed flow reflects true patient delivery ([[Goal-Directed Perfusion]]).
 
 ## Pearls & Pitfalls
-- **$\text{CO}_2$ Flushing Before [[Circuit Priming and Debubbling]]:** Flushing a dry ALF with $100\%\ \text{CO}_2$ ($2\text{--}4\text{ L/min}$ for $2\text{--}5\text{ min}$) displaces poorly soluble nitrogen ($\text{N}_2$); because $\text{CO}_2$ is **$\approx 25\times$ more soluble** in aqueous prime, residual microbubbles trapped on the pleated screen dissolve rapidly rather than embolizing on bypass.
+- **$\text{CO}_2$ Flushing Before [[Circuit Priming and Debubbling]]:** Flushing a dry ALF with $100\%\ \text{CO}_2$ ($2\text{--}4\text{ L/min}$ for $2\text{--}5\text{ min}$) displaces poorly soluble nitrogen ($\text{N}_2$); because $\text{CO}_2$ is **$\approx 22\text{--}25\times$ more soluble than $\text{O}_2$** and **$\approx 45\text{--}50\times$ more soluble than $\text{N}_2$** in aqueous prime, residual microbubbles trapped on the pleated screen dissolve rapidly rather than embolizing on bypass.
 - **[[One-Way Purge and Vent Valves]] Orientation Is Critical:** Always confirm the one-way valve on the ALF purge line is oriented **away from the filter toward the venous reservoir** during the [[Pre-Bypass Safety Checklist]]. A missing or reversed valve—especially with [[Vacuum-Assisted Venous Drainage]] (VAVD)—can pull air into the arterial filter or cause retrograde arterial exsanguination.
 - **Clamp the Purge Line Whenever the Arterial Pump Stops:** Leaving the ALF purge line open during [[Weaning and Separation from CPB]], [[Retrograde Autologous Priming]] (RAP), or circulatory arrest allows **retrograde arterial blood loss** from the patient's aorta back into the venous reservoir (and risks air entrainment if negative pressure develops).
 - **Exceeding Bubble-Point Pressure Causes [[Massive Air Embolism]]:** An ALF is **not** an absolute barrier against gross air—if a large air bolus arrives and arterial line pressure exceeds $\Delta P_{\text{bp}}$, air is **forced across the wetted screen** into the systemic circulation. Rely on the [[Level Sensor]] and [[Bubble Detector]] servo-regulated to stop the arterial pump.
