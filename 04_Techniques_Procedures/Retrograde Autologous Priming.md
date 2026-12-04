@@ -8,7 +8,7 @@ tags:
   - hemodilution
   - priming
   - technique
-status: draft
+status: verified
 sources:
   - "STS/SCA/AmSECT/SABM Update to the Clinical Practice Guidelines on Patient Blood Management (Ann Thorac Surg, 2021)"
   - "Rosengart et al., Retrograde Autologous Priming for Cardiopulmonary Bypass: A Safe and Effective Means of Decreasing Hemodilution and Transfusion Requirements (J Thorac Cardiovasc Surg, 1998)"

@@ -8,7 +8,7 @@ tags:
   - mcs
   - heartmate-3
   - hardware
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Mehra et al., Five-Year Outcomes in Patients With Fully Magnetically Levitated vs Axial-Flow Left Ventricular Assist Devices in the MOMENTUM 3 Randomized Trial (JAMA, 2022)"
@@ -28,7 +28,7 @@ sources:
   - **Inflow Cannula:** Inserted into the left ventricular apex (oriented toward the mitral valve, avoiding the interventricular septum and free wall).
   - **Pump Housing:** Sits within the pericardial space (HM3) and connects via a Dacron **outflow graft** anastomosed end-to-side to the ascending aorta (or descending aorta in select reoperations).
   - **Driveline & External System:** Percutaneous tunneled driveline exits the abdominal wall to a wearable **system controller** powered by dual rechargeable lithium-ion batteries (or AC power module).
-- **Artificial Pulse (HeartMate 3):** Programmed asynchronous rotor speed modulation every **$2\text{ seconds}$** (drops $2000\text{ RPM}$ for $0.15\text{ s}$, then rises $4000\text{ RPM}$ above baseline for $0.20\text{ s}$) to wash out the impeller housing and reduce stasis/thrombosis—does **not** necessarily produce a palpable radial pulse.
+- **Artificial Pulse (HeartMate 3):** Programmed asynchronous rotor speed modulation every **$2\text{ seconds}$** (active when set speed $> 4000\text{ RPM}$: drops **$2000\text{ RPM}$ below baseline** for $0.15\text{ s}$, then increases by $4000\text{ RPM}$ to **$2000\text{ RPM}$ above baseline** for $0.20\text{ s}$, before returning to baseline) to wash out the impeller housing and reduce stasis/thrombosis—does **not** necessarily produce a palpable radial pulse.
 
 ## Clinical Targets & Formulas
 - **HeartMate 3 Operating Parameters:**

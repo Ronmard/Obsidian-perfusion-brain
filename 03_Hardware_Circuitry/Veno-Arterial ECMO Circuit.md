@@ -8,7 +8,7 @@ tags:
   - mcs
   - ecls
   - hardware
-status: draft
+status: verified
 sources:
   - "ELSO Red Book: Extracorporeal Life Support, 6th Ed. (2022)"
   - "ELSO Guidelines for Adult Cardiac Failure (2021)"
@@ -32,7 +32,7 @@ sources:
 ## Clinical Targets & Formulas
 - **Target Circuit Flow & Indexed Oxygen Delivery:**
   $$Q_{\text{VA-ECMO}} = \text{CI}_{\text{target}} \times \text{BSA} \approx 2.2\text{--}2.5\text{ L/min/m}^2 \quad (\text{typically } 50\text{--}70\text{ mL/kg/min, or } 3.5\text{--}5.5\text{ L/min in adults})$$
-  $$\text{DO}_2\text{i} = \text{Flow Index} \times \left(1.34 \times \text{Hb} \times \text{SaO}_2 + 0.0031 \times \text{PaO}_2\right) \ge 280\text{--}300\text{ mL/min/m}^2$$
+  $$\text{DO}_2\text{i} = \text{Flow Index} \times \left(1.34 \times \text{Hb} \times \text{SaO}_2 + 0.0031 \times \text{PaO}_2\right) \times 10 \ge 280\text{--}300\text{ mL/min/m}^2$$
 - **Transmembrane Pressure Gradient ($\Delta P$):**
   $$\Delta P = P_{\text{pre-oxy}} - P_{\text{post-oxy}}$$
   - Normal: **$10\text{--}40\text{ mmHg}$** (flow- and device-dependent).

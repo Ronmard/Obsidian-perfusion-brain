@@ -8,7 +8,7 @@ tags:
   - hyperkalemia
   - sirs
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Journois et al., High-Volume, Zero-Balanced Hemofiltration to Reduce Delayed Inflammatory Response to Cardiopulmonary Bypass in Children (Anesthesiology, 1996)"
@@ -43,7 +43,7 @@ sources:
 
 ## Pearls & Pitfalls
 - **Prevent Hyperchloremic Acidosis & Ionized Electrolyte Depletion:** High-volume ZBUF using *unbuffered* $0.9\%\text{ NaCl}$ ($[\text{Cl}^-] = 154\text{ mEq/L}$, $\text{SID} = 0$) induces severe hyperchloremic metabolic acidosis (**[[Strong Ion Difference]]**) and strips ionized **[[Calcium Homeostasis|Ca$^{2+}$]]** and **[[Magnesium Sulfate|Mg$^{2+}$]]** from plasma. Always buffer saline with **[[Sodium Bicarbonate]]** (or use balanced hemofiltration fluid) and replace $\text{Ca}^{2+}$/$\text{Mg}^{2+}$ per serial blood gases.
-- **Heparin & Drug Washout:** High-volume ZBUF ($> 2\text{--}3\text{ L}$) convectively clears a fraction of **[[Unfractionated Heparin]]** (MW $3\text{--}30\text{ kDa}$) as well as water-soluble agents (e.g., **[[Tranexamic Acid]]**, antibiotics, anesthetic adjuncts). Always recheck **[[Activated Clotting Time|ACT]]** during and immediately after ZBUF and redose heparin if indicated.
+- **Anticoagulation & Drug Washout:** High-volume ZBUF ($> 2\text{--}3\text{ L}$) convectively clears small, unbound water-soluble agents (e.g., **[[Tranexamic Acid]]**, antibiotics, anesthetic adjuncts). By contrast, **[[Unfractionated Heparin]]** (strongly negatively charged and bound to [[Antithrombin III]]/plasma proteins) has a sieving coefficient **$S \approx 0$** with clinically negligible direct ultrafiltrate loss—still recheck **[[Activated Clotting Time|ACT]]** routinely during and after ZBUF to track time-dependent heparin metabolism and volume shifts.
 - **Compensate for Internal Arteriovenous Shunt Flow:** When fed from the post-oxygenator arterial manifold and returning to the reservoir, the **[[Hemoconcentrator]]** diverts **$200\text{--}500\text{ mL/min}$** away from the patient—increase total arterial pump flow accordingly (or verify distal patient flow) to protect **[[DO2i]]**.
 - **Anticipate Post-ZBUF Potassium Rebound:** Because $98\%$ of total body $\text{K}^+$ is intracellular, serum $[\text{K}^+]$ commonly rebounds by **$0.3\text{--}0.8\text{ mEq/L}$** shortly after ZBUF ends; aim for a post-ZBUF $[\text{K}^+]$ of **$4.0\text{--}4.5\text{ mEq/L}$** and confirm on a repeat ABG before **[[Weaning and Separation from CPB]]**.
 - **No Net Hemoconcentration Alone:** Pure $1:1$ ZBUF does **not** raise hematocrit; if hemoconcentration is also required, transition to net-negative **[[Conventional Ultrafiltration|CUF]]** (when reservoir volume allows) or post-CPB **[[Modified Ultrafiltration|MUF]]**.

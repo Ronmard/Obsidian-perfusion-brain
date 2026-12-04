@@ -9,7 +9,7 @@ tags:
   - transfusion
   - point-of-care
   - hardware
-status: draft
+status: verified
 sources:
   - "STS/SCA/AmSECT/SABM Update to the Clinical Practice Guidelines on Patient Blood Management (2021)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
@@ -47,7 +47,7 @@ sources:
   - Isolates true platelet mechanical contribution independent of plasma fibrinogen concentration.
 - **FIBTEM-Guided [[Fibrinogen Concentrate]] Dosing Formula:**
   $$\text{Fibrinogen Dose (g)} = \frac{\text{Target FIBTEM MCF (mm)} - \text{Measured FIBTEM MCF (mm)}}{140} \times \text{Weight (kg)}$$
-  - Rule of thumb: roughly **$0.5\text{ g}$ fibrinogen per $10\text{ kg}$** raises FIBTEM $\text{MCF}$ by $\approx 1\text{--}2\text{ mm}$.
+  - Rule of thumb: roughly **$0.5\text{ g}$ fibrinogen in a $70\text{ kg}$ adult ($\approx 6\text{--}7\text{ mg/kg}$)** raises FIBTEM $\text{MCF}$ by **$\approx 1\text{ mm}$** (so **$25\text{--}50\text{ mg/kg}$** raises FIBTEM $\text{MCF}$ by $\approx 4\text{--}8\text{ mm}$).
 
 ## Pearls & Pitfalls
 - **Treat Fibrinogen Before Platelets or Factors (A5/A10 Speed Advantage):** Severe hypofibrinogenemia ($\text{FIBTEM A10} < 6\text{ mm}$) artificially prolongs **EXTEM $\text{CT}$** and lowers **EXTEM $\text{A10/MCF}$** even when clotting factors and platelets are adequate—always check **FIBTEM $\text{A5/A10}$** first (available within $5\text{--}10\text{ min}$) before ordering FFP or platelets.

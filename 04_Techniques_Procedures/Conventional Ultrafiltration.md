@@ -8,7 +8,7 @@ tags:
   - hemoconcentration
   - blood-conservation
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "STS/SCA/AmSECT/SABM Update to the Clinical Practice Guidelines on Patient Blood Management (Ann Thorac Surg, 2021)"
@@ -48,5 +48,5 @@ sources:
 - **Account for Arteriovenous Shunt Flow (Arterial Steal):** Feeding the **[[Hemoconcentrator]]** from the post-oxygenator manifold and returning to the venous reservoir shunts **$200\text{--}500\text{ mL/min}$** away from the patient. Always increase total pump flow by the shunt rate—or monitor true patient arterial flow with an ultrasonic flow probe *distal* to the hemoconcentrator takeoff—to protect systemic **[[DO2i]]** and **[[Goal-Directed Perfusion]]**.
 - **Strictly Limited by Reservoir Volume:** Unlike **[[Modified Ultrafiltration|MUF]]**, CUF can only remove volume available above the safe minimum level of the **[[Hard-Shell Venous Reservoir]]** (and **[[Level Sensor]]**). Never over-drain the reservoir during CUF, as low reservoir volume risks **[[Massive Air Embolism]]**.
 - **Does Not Lower Plasma $[\text{K}^+]$ Alone:** Because CUF removes plasma water and $\text{K}^+$ in equal proportion (isosmolar filtrate), net *total body* $\text{K}^+$ decreases, but serum $[\text{K}^+]$ remains essentially unchanged. To actively lower **[[Severe Hyperkalemia on CPB]]**, pair ultrafiltration with $\text{K}^+$-free balanced crystalloid replacement (**[[Zero-Balance Ultrafiltration|ZBUF]]**).
-- **Anticoagulation & Drug Monitoring:** **[[Unfractionated Heparin]]** (MW $3\text{--}30\text{ kDa}$) is partially filtered and membrane-adsorbed during high-volume ultrafiltration; recheck **[[Activated Clotting Time|ACT]]** after substantial fluid removal to prevent subtherapeutic anticoagulation.
+- **Anticoagulation & Drug Monitoring:** Although **[[Unfractionated Heparin]]** has a molecular weight of $3\text{--}30\text{ kDa}$, its strong negative charge and high plasma protein binding (e.g., to [[Antithrombin III]], $58\text{ kDa}$) yield an effective sieving coefficient **$S \approx 0$** (clinically negligible direct clearance in ultrafiltrate; pure CUF actually concentrates circulating heparin/proteins as plasma water is removed). Continue routine **[[Activated Clotting Time|ACT]]** monitoring to account for time-dependent heparin metabolism and volume shifts, and recognize that small unbound water-soluble drugs (e.g., [[Tranexamic Acid]], antibiotics) *are* cleared.
 - **Inspect Effluent Continuously & Avoid Over-Filtration:** Pink or red-tinged effluent indicates **fiber rupture** (blood leak) or severe **[[Hemolysis on CPB]]**—clamp and isolate the hemoconcentrator immediately. Excessive CUF volume ($> 30\text{--}40\text{ mL/kg}$ or aggressive volume depletion) has been linked to higher rates of postoperative **[[Acute Kidney Injury on CPB]]**; titrate conservatively to clinical volume status and target hematocrit.

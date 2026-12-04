@@ -7,7 +7,7 @@ tags:
   - mcs
   - counterpulsation
   - hardware
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Thiele et al., Intraaortic Balloon Support for Myocardial Infarction with Cardiogenic Shock (IABP-SHOCK II, N Engl J Med, 2012)"
@@ -20,7 +20,7 @@ sources:
 ## Overview
 - **Percutaneous temporary mechanical circulatory support (MCS) device** that provides **diastolic augmentation** and **systolic afterload reduction** via counterpulsation in the **descending thoracic aorta** (see [[Aortic Root, Arch & Great Vessel Anatomy]]).
 - **Hardware Components:** Dual-lumen $7.5\text{--}8\text{ Fr}$ catheter (inner lumen for central aortic arterial pressure monitoring/guidewire; outer lumen for gas shuttle) connected to a microprocessor-controlled pneumatic console delivering **helium** into a $30\text{--}50\text{ mL}$ polyurethane balloon.
-  - **Why Helium?** Ultra-low density and viscosity permit rapid shuttle transit through narrow catheter lumens at high heart rates, and its high blood solubility/rapid diffusion minimizes morbidity if balloon rupture occurs.
+  - **Why Helium?** Ultra-low density and viscosity permit rapid shuttle transit through narrow catheter lumens at high heart rates; although helium has **very low blood solubility** (much lower than $\text{CO}_2$, making balloon rupture a gas-embolism hazard), its high diffusivity down a zero-baseline partial pressure gradient helps small microbubbles clear faster than air.
 - **Dual Counterpulsation Physiology:**
   1. **Diastolic Inflation** (timed to the **dicrotic notch** / aortic valve closure): Displaces blood proximally into the aortic root, augmenting diastolic pressure, **[[Coronary Perfusion Pressure]]**, and myocardial $\text{O}_2$ supply.
   2. **Presystolic Deflation** (timed immediately before **isovolumetric contraction** / aortic valve opening): Creates a transient aortic pressure drop ("Windkessel" effect), lowering **end-diastolic aortic pressure** (afterload), reducing LV wall tension and myocardial $\text{O}_2$ consumption ($\text{MVO}_2$), and modestly increasing [[Cardiac Output and Cardiac Index|cardiac output]] ($\approx 0.5\text{--}1.0\text{ L/min}$ or $10\text{--}20\%$).

@@ -9,7 +9,7 @@ tags:
   - transfusion
   - point-of-care
   - hardware
-status: draft
+status: verified
 sources:
   - "STS/SCA/AmSECT/SABM Update to the Clinical Practice Guidelines on Patient Blood Management (2021)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."

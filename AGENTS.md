@@ -86,7 +86,7 @@ sources:
 ## 8. Vault Maintenance Backlog
 *(Active work items — update progress or remove each item once resolved.)*
 
-- [ ] **Systematic Clinical Verification Pass (`draft` → `verified`, 272 / 387 verified):**
+- [ ] **Systematic Clinical Verification Pass (`draft` → `verified`, 293 / 387 verified):**
   - **Workflow:** Verify notes top-down following `00_Maps_of_Content/Perfusion_MOC.md` in subsection batches (using the stronger parent model per Section 7). **Always report any clinical inaccuracies or discrepancies to the user before making edits.**
   - **Completed:**
     - [x] `01_Physiology/` — Oxygen Transport & Metabolism (9/9 verified)
@@ -106,9 +106,11 @@ sources:
     - [x] `03_Hardware_Circuitry/` — Gas Exchange & Thermal Regulation (4/4 verified)
     - [x] `03_Hardware_Circuitry/` — Reservoirs, Cannulae & Tubing (11/11 verified)
     - [x] `03_Hardware_Circuitry/` — Safety Devices, Filtration & Blood Processing (8/8 verified)
+    - [x] `03_Hardware_Circuitry/` — Monitoring & Diagnostics (6/6 verified)
+    - [x] `03_Hardware_Circuitry/` — Mechanical Circulatory Support Hardware (6/6 verified) — **`03_Hardware_Circuitry/` 100% complete (38/38)**
+    - [x] `04_Techniques_Procedures/` — Circuit Preparation & Blood Conservation (9/9 verified)
   - **Next Up:**
-    - [ ] `03_Hardware_Circuitry/` (12 remaining: 26/38 verified)
-    - [ ] `04_Techniques_Procedures/` (41 notes)
+    - [ ] `04_Techniques_Procedures/` — remaining 32 notes (Conduct of CPB, Myocardial Protection, Special Procedures, ECLS/MCS)
     - [ ] `05_Emergency_Algorithms/` (27 notes)
     - [ ] `06_Anatomy/` (12 notes)
     - [ ] `07_Pediatric_Congenital/` (23 notes)

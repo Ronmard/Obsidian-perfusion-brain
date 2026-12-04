@@ -8,7 +8,7 @@ tags:
   - cpb-conduct
   - safety
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
@@ -22,7 +22,7 @@ sources:
 - **Systematic preparation, fluid filling, and complete air evacuation** of the cardiopulmonary bypass (CPB) circuit prior to patient cannulation to prevent gaseous microemboli (GME), **[[Massive Air Embolism]]**, and excessive hemodilution.
 - **Pre-Prime $\text{CO}_2$ Flushing:**
   - Flushing the dry circuit (especially the **[[Hollow-Fiber Membrane Oxygenator]]** and **[[Arterial Line Filter]]**) with $100\%$ medical-grade $\text{CO}_2$ displaces room air ($\approx 78\%$ poorly soluble nitrogen).
-  - Because $\text{CO}_2$ is **$\approx 20\text{--}25\times$ more soluble in aqueous solutions/blood than $\text{N}_2$**, any residual microscopic gas pockets dissolve rapidly into the prime fluid rather than persisting as stable nitrogen microbubbles.
+  - Because $\text{CO}_2$ is **$\approx 40\text{--}50\times$ more soluble in aqueous solutions/blood than $\text{N}_2$** (and $\approx 20\text{--}25\times$ more soluble than $\text{O}_2$), any residual microscopic gas pockets dissolve rapidly into the prime fluid rather than persisting as stable nitrogen microbubbles.
 - **Prime Fluid Selection & Additives:**
   - **Balanced Crystalloid Base:** Plasma-Lyte A or Normosol-R (physiological pH $7.4$, isotonic, calcium-free, low chloride—avoids the hyperchloremic metabolic acidosis of $0.9\%$ normal saline and prevents citrate-calcium clotting if blood is added).
   - **Colloids (Optional/Institutional):** $5\%$ or $25\%$ **Albumin** ($25\text{--}50\text{ g}$) helps maintain colloid oncotic pressure (COP), coats hydrophobic circuit surfaces to reduce platelet adhesion/consumption, and attenuates tissue edema; hydroxyethyl starches (HES) are avoided due to coagulopathy and **[[Acute Kidney Injury on CPB|AKI]]** risk.

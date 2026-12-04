@@ -8,7 +8,7 @@ tags:
   - lv-unloading
   - micro-axial-pump
   - hardware
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Burkhoff et al., Hemodynamics of Mechanical Circulatory Support (J Am Coll Cardiol, 2015)"
@@ -45,7 +45,7 @@ sources:
   - **Impella CP:** Inlet cage **$3.5\text{ cm}$** below the aortic valve annulus in the mid-LV cavity (clear of the anterior mitral leaflet, chordae, and septum).
   - **Impella 5.5:** Inlet area **$5.0\text{ cm}$** below the aortic valve annulus.
 - **Anticoagulation & Hemolysis Surveillance:**
-  - **Systemic Anticoagulation:** [[Unfractionated Heparin]] (accounting for purge heparin delivery) targeting **anti-Xa $0.2\text{--}0.4\text{ IU/mL}$** or **aPTT $55\text{--}75\text{ s}$** ([[Activated Clotting Time|ACT]] $160\text{--}180\text{ s}$ during insertion).
+  - **Systemic Anticoagulation:** [[Unfractionated Heparin]] (accounting for purge heparin delivery) targeting **[[Activated Clotting Time|ACT]] $\ge 250\text{ s}$ during insertion** (prior to removing the peel-away sheath dilator), then **anti-Xa $0.2\text{--}0.4\text{ IU/mL}$**, **aPTT $55\text{--}75\text{ s}$**, or **ACT $160\text{--}180\text{ s}$** during maintenance support (ACT $< 150\text{ s}$ prior to sheath removal).
   - **Hemolysis Markers:** Monitor **plasma-free hemoglobin (pfHb $< 20\text{--}40\text{ mg/dL}$)**, LDH, haptoglobin, and urine color (hemoglobinuria signals malposition or suction).
 
 ## Pearls & Pitfalls

@@ -8,7 +8,7 @@ tags:
   - hemodilution
   - hemostasis
   - technique
-status: draft
+status: verified
 sources:
   - "STS/SCA/AmSECT/SABM Update to the Clinical Practice Guidelines on Patient Blood Management (Ann Thorac Surg, 2021)"
   - "Gross JB, Estimating Allowable Blood Loss: Corrected for Dilution (Anesthesiology, 1983)"
@@ -48,5 +48,5 @@ sources:
 - **ANH Can Backfire If It Causes Excessive On-CPB Hemodilution:** Harvesting too much blood in a small or borderline-anemic patient drops on-bypass Hct below $20\%$ and compromises **[[DO2i]]**, triggering **[[Acute Kidney Injury on CPB|AKI]]** or forcing early re-infusion *during* CPB (negating platelet protection); always calculate post-ANH + post-CPB $\text{Hct}$ *before* harvesting.
 - **Avoid Excessive Crystalloid Replacement ("Over-Dilution Trap"):** Replacing $1000\text{ mL}$ of harvested blood with $3000\text{ mL}$ of crystalloid floods the extravascular space and severely dilutes the patient on CPB; modern cardiac anesthesia uses **$1:1$ albumin** or **restrictive crystalloid + [[Phenylephrine]]** alongside **[[Retrograde Autologous Priming|RAP]]** and **[[Conventional Ultrafiltration|CUF]]**.
 - **Keep ANH Blood at Room Temperature and Re-Infuse After Protamine:** Chilling ANH units induces irreversible platelet shape change and rapid splenic clearance; re-infusing *before* **[[Protamine Sulfate]]** exposes the fresh platelets to heparinized CPB circuitry and suction trauma.
-- **Citrate Toxicity on Rapid Re-Infusion:** CPDA-1 anticoagulant chelates ionized calcium—monitor **$\text{Ca}^{2+}$** and administer **[[Calcium Homeostasis|calcium chloride]]** as needed during rapid post-bypass ANH re-infusion to prevent myocardial depression and hypotension.
+- **Citrate Toxicity on Rapid Re-Infusion:** CPDA-1 anticoagulant chelates ionized calcium—monitor **$\text{Ca}^{2+}$** and administer **[[Calcium Chloride|calcium chloride]]** as needed during rapid post-bypass ANH re-infusion to prevent myocardial depression and hypotension.
 - **Never Lose Track of Collection Volume or Labeling:** Under-filling a $450\text{ mL}$ CPDA-1 bag ($< 300\text{ mL}$) creates an excess citrate-to-blood ratio that damages RBCs/platelets, while over-filling ($> 525\text{ mL}$) risks microclot formation in the bag—always weigh bags on a calibrated scale ($\approx 1.05\text{ g/mL}$).

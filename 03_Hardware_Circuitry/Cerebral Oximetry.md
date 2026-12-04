@@ -8,7 +8,7 @@ tags:
   - neuromonitoring
   - cerebral-perfusion
   - hardware
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Denault et al., A Proposed Algorithm for the Intraoperative Use of Brain Near-Infrared Spectroscopy (Semin Cardiothorac Vasc Anesth, 2007)"

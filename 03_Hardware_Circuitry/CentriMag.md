@@ -8,7 +8,7 @@ tags:
   - vad
   - centrifugal-pump
   - hardware
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Borisenko et al., The Use of CentriMag Circulatory Support System in Patients with Cardiogenic Shock: Meta-Analysis (J Thorac Cardiovasc Surg, 2014)"

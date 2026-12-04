@@ -8,7 +8,7 @@ tags:
   - ecls
   - ards
   - hardware
-status: draft
+status: verified
 sources:
   - "ELSO Red Book: Extracorporeal Life Support, 6th Ed. (2022)"
   - "Tonna et al., Management of Adult Patients Supported with Venovenous Extracorporeal Membrane Oxygenation (VV ECMO): Guideline from ELSO (ASAIO J, 2021)"

@@ -9,7 +9,7 @@ tags:
   - pediatric-cpb
   - blood-conservation
   - technique
-status: draft
+status: verified
 sources:
   - "Naik et al., A Prospective Randomized Study of a Modified Technique of Ultrafiltration During Pediatric Open-Heart Surgery (Circulation, 1991)"
   - "STS/SCA/AmSECT/SABM Update to the Clinical Practice Guidelines on Patient Blood Management (Ann Thorac Surg, 2021)"
@@ -25,10 +25,10 @@ sources:
   1. **Arteriovenous MUF (AV-MUF — Classic Naik/Elliott Technique):** Blood is drawn **retrogradely** from the **[[Arterial Cannulae|aortic cannula]]** via a dedicated roller pump, passed through a **[[Hemoconcentrator]]** (and heat exchanger), and returned directly into the **right atrium** (via the venous cannula or dedicated RA catheter). Concurrently, the main arterial pump slowly infuses residual blood from the **[[Hard-Shell Venous Reservoir]]** into the patient to match ultrafiltrate loss and maintain constant filling pressures.
   2. **Venovenous MUF (VV-MUF):** Blood is drawn from a venous cannula (IVC/RA), pumped through the **[[Hemoconcentrator]]**, and returned to the RA/SVC—eliminates aortic-to-venous shunting (avoiding systemic/coronary steal and aortic air entrainment) at the cost of slight recirculation.
 - **Physiological Benefits & Clinical Evidence:**
-  - **Class I (Level of Evidence A) Standard of Care in [[Pediatric and Neonatal CPB]]** (2021 STS/SCA/AmSECT/SABM guidelines): markedly superior to **[[Conventional Ultrafiltration|CUF]]** alone because it is not constrained by venous reservoir volume.
+  - **Standard of Care in [[Pediatric and Neonatal CPB]]:** Markedly superior to **[[Conventional Ultrafiltration|CUF]]** alone in infants and children because it is not constrained by venous reservoir volume (previously cited as Class I, LOE A in the 2011 STS/SCA guidelines based heavily on pediatric trials).
   - Rapidly elevates hematocrit ($+8\text{--}12\%$), colloid oncotic pressure, platelets, and clotting factors; reduces total body water, myocardial/pulmonary interstitial edema, postoperative bleeding, and allogeneic transfusion requirements.
   - Improves LV systolic/diastolic compliance, increases **[[Mean Arterial Pressure|MAP]]**, lowers **[[Pulmonary Vascular Resistance|PVR]]**, improves alveolar-arterial oxygenation, and clears inflammatory mediators (IL-6, TNF-$\alpha$, C3a/C5a, endothelin-1) associated with **[[Systemic Inflammatory Response Syndrome]]**.
-  - In adult CPB, used selectively (e.g., small BSA, baseline anemia, prolonged CPB, **[[Jehovahs Witness Bloodless Perfusion]]**).
+  - **Adult CPB (Class IIb, Level of Evidence B-R — 2021 STS/SCA/AmSECT/SABM guidelines):** Downgraded for routine adult use due to limited adult RCT data; used selectively (e.g., small BSA, baseline anemia, prolonged CPB, **[[Jehovahs Witness Bloodless Perfusion]]**).
 
 ## Clinical Targets & Formulas
 - **MUF Pump Flow Rate ($Q_{\text{MUF}}$):**

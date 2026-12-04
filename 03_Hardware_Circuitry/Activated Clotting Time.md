@@ -9,7 +9,7 @@ tags:
   - point-of-care
   - heparin
   - hardware
-status: draft
+status: verified
 sources:
   - "STS/SCA/AmSECT Clinical Practice Guidelines: Anticoagulation During Cardiopulmonary Bypass (2018)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
