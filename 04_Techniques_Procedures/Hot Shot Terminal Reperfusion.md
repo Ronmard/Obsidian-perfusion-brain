@@ -8,7 +8,7 @@ tags:
   - reperfusion
   - hot-shot
   - technique
-status: draft
+status: verified
 sources:
   - "Buckberg GD. Controlled Reperfusion After Ischemia (J Thorac Cardiovasc Surg, 1986; 2002)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."

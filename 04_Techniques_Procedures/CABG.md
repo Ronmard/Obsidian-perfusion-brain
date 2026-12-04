@@ -6,7 +6,7 @@ tags:
   - cabg
   - myocardial-protection
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization"

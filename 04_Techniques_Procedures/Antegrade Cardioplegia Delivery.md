@@ -7,7 +7,7 @@ tags:
   - myocardial-protection
   - antegrade
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "2024 EACTS/EACTAIC/EBCP Guidelines on Cardiopulmonary Bypass in Adult Cardiac Surgery"
@@ -39,7 +39,7 @@ sources:
 - **Typical Induction & Maintenance Volumes / Redosing Intervals:**
   - **4:1 Blood Cardioplegia ([[Buckberg Cardioplegia]] / [[Microplegia]]):** Induction **$1000\text{ mL}$** (or $10\text{--}15\text{ mL/kg}$); maintenance **$300\text{--}500\text{ mL}$** every **$15\text{--}20\text{ min}$**.
   - **[[Del Nido Cardioplegia]] (1:4 Blood:Crystalloid):** Induction **$1000\text{ mL}$** (adults) or **$20\text{ mL/kg}$** (max $1000\text{ mL}$ pediatrics); single-dose protection **$60\text{--}90\text{ min}$** (redose $250\text{--}500\text{ mL}$ if cross-clamp exceeds $60\text{--}90\text{ min}$).
-  - **[[HTK Custodiol Cardioplegia]]:** **$2000\text{ mL}$** (adults) or **$30\text{--}50\text{ mL/kg}$** delivered slowly over **$6\text{--}8\text{ min}$** at $40\text{--}50\text{ mmHg}$ after arrest; protection up to **$120\text{--}180\text{ min}$**.
+  - **[[HTK Custodiol Cardioplegia]]:** **$20\text{--}30\text{ mL/kg}$** (typically **$2000\text{ mL}$** in adults; **$30\text{--}50\text{ mL/kg}$** in pediatrics), initiated at **$80\text{--}100\text{ mmHg}$** until arrest then reduced to **$40\text{--}50\text{ mmHg}$** over **$6\text{--}8\text{ min}$**; protection up to **$120\text{--}180\text{ min}$**.
 - **Delivery Temperature & Arrest Endpoints:**
   - **Cold Blood/Crystalloid:** **$4\text{--}10^\circ\text{C}$** (target myocardial septal temperature **$10\text{--}15^\circ\text{C}$**).
   - **Electromechanical Arrest:** Complete ECG flatline (asystole) ideally within **$30\text{--}60\text{ s}$** of initiating delivery.

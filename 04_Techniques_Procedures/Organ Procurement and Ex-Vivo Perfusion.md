@@ -10,7 +10,7 @@ tags:
   - evhp
   - transplant
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "ISHLT Consensus Statement on Donation After Circulatory Death (DCD) Heart Transplantation (2023)"

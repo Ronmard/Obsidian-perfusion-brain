@@ -7,7 +7,7 @@ tags:
   - oxygenator-failure
   - crisis-management
   - hardware-failure
-status: draft
+status: verified
 sources:
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
@@ -54,7 +54,7 @@ sources:
 
 ## Pearls & Pitfalls
 - **Never Replace an Oxygenator Without First Checking the Gas Line:** The #1 mimicker of oxygenator failure is a **disconnected, kinked, or empty $\text{O}_2$ supply** (**[[Oxygenator Gas Supply Failure]]**) or an uncalibrated **[[Gas Blender and Vaporizer]]**—always switch to a verified backup E-cylinder $\text{O}_2$ tank directly into the oxygenator gas inlet as a 5-second diagnostic test.
-- **High Pressure Excursion (HPE) Often Occurs Within Minutes of Initiation:** Platelets adhere to the membrane shortly after CPB start; if $\Delta P$ climbs rapidly, administer **[[Unfractionated Heparin]]** (verify ACT) and consider **epoprostenol/vasodilators** only if transient—never ignore a climbing $P_{\text{pre-oxy}}$ above **$300\text{ mmHg}$**, as tubing rupture or complete occlusion is imminent.
+- **High Pressure Excursion (HPE) Often Occurs Within Minutes of Initiation:** Platelets adhere to the membrane shortly after CPB start; if $\Delta P$ climbs rapidly, administer **[[Unfractionated Heparin]]** (verify ACT) and consider **[[Epoprostenol|epoprostenol]] (prostacyclin, for platelet-mediated HPE)** only if transient—never ignore a climbing $P_{\text{pre-oxy}}$ above **$300\text{ mmHg}$**, as tubing rupture or complete occlusion is imminent.
 - **Transfer All Auxiliary Lines Carefully:** Remember to clamp and transfer (or temporarily isolate) the **[[Cardioplegia Delivery Cannulae|cardioplegia]]** takeoff, **[[Hemoconcentrator]]** line, and **[[Arterial Line Filter]]** purge line so air is not entrained into the new oxygenator.
 - **Keep a Spare Oxygenator & Emergency Tubing Clamps Immediately Available:** Per AmSECT standards, a backup oxygenator, sterile tubing cutters, and extra clamps must be in the OR suite during every CPB case, and teams should perform periodic **changeout simulation drills**.
 - **Check Temperature & Anticoagulation Post-Changeout:** Re-verify **[[Activated Clotting Time|ACT]]**, arterial blood gas, **[[Line Pressure Transducer]]** zeroing, and **[[Bubble Detector]]** arming immediately after resuming bypass.

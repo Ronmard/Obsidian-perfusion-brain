@@ -7,7 +7,7 @@ tags:
   - fetal-circulation
   - transitional-physiology
   - ductal-dependent
-status: draft
+status: verified
 sources:
   - "Jonas RA. Comprehensive Surgical Management of Congenital Heart Disease, 2nd ed."
   - "Gravlee GP, Davis RF, Hammon J, Kussman B. Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th ed."
@@ -21,7 +21,7 @@ sources:
   - Oxygenation occurs in the **low-resistance placenta** rather than the fluid-filled, high-resistance fetal lungs (only **~8–10%** of combined ventricular output [CVO] perfuses the lungs).
   - **Ductus Venosus**: Shunts **~50%** of well-oxygenated umbilical venous blood ($PO_2 \approx 30\text{–}35\text{ mmHg}$, $SO_2 \approx 70\text{–}80\%$) directly into the IVC, bypassing the hepatic microcirculation.
   - **Foramen Ovale**: Eustachian valve streams ductus venosus blood across the **foramen ovale** (right-to-left) into the left atrium → left ventricle → ascending aorta, preferentially delivering the highest-$SO_2$ blood (**~65%**) to the **coronary arteries and brain**.
-  - **Ductus Arteriosus (DA)**: Connects the main pulmonary artery to the descending aorta just distal to the left subclavian artery; carries **~85–90%** of RV output (~55–60% of CVO) right-to-left into the descending aorta ($SO_2 \approx 50\text{–}55\%$) and back to the placenta via two **umbilical arteries**.
+  - **Ductus Arteriosus (DA)**: Connects the main pulmonary artery to the descending aorta just distal to the left subclavian artery; carries **~85–90%** of RV output (~50% of CVO) right-to-left into the descending aorta ($SO_2 \approx 50\text{–}55\%$) and back to the placenta via two **umbilical arteries**.
 - **Hemodynamic Transition at Birth (Parallel → Series Circulation)**:
   - **Umbilical Cord Clamping**: Removes the low-resistance placenta → abrupt surge in **[[Systemic Vascular Resistance]] (SVR)** and left-sided pressures.
   - **First Breaths & Lung Expansion**: Alveolar oxygenation ($PaO_2 \uparrow$) and lung inflation trigger pulmonary vasodilation (NO/prostacyclin release) → dramatic drop in **[[Pulmonary Vascular Resistance]] (PVR)** and **$8\text{–}10\times$ increase** in pulmonary blood flow.

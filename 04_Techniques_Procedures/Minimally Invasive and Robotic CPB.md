@@ -8,7 +8,7 @@ tags:
   - peripheral-cannulation
   - endoballoon
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Hensley's Practical Approach to Cardiothoracic Anesthesia, 6th Ed."
@@ -25,7 +25,7 @@ sources:
   1. **Transthoracic Cross-Clamp (Chitwood Clamp):** External clamp placed across the ascending aorta through a separate chest port, combined with a percutaneous/direct aortic root vent/cardioplegia cannula for **[[Antegrade Cardioplegia Delivery|antegrade]]** arrest (commonly **[[Del Nido Cardioplegia]]** or **[[HTK Custodiol Cardioplegia]]** to minimize redosing interruptions).
   2. **Endoaortic Balloon Occlusion (IntraClude):** Triple-lumen balloon catheter advanced via a side-arm of the femoral arterial cannula into the ascending aorta under TEE guidance; simultaneously **occludes the ascending aorta**, delivers **[[Antegrade Cardioplegia Delivery|antegrade cardioplegia]]**, vents the aortic root, and monitors **aortic root pressure**.
   3. **EndoPlege (Percutaneous Coronary Sinus Catheter):** Placed via the RIJ vein under TEE/fluoroscopy for **[[Retrograde Cardioplegia Delivery|retrograde cardioplegia]]** when aortic insufficiency is present or redosing is required.
-- **$\text{CO}_2$ Field Flooding:** Continuous **carbon dioxide insufflation** into the right hemithorax displaces nitrogen from the surgical field, dramatically accelerating resorption of residual intracardiac microbubbles because $\text{CO}_2$ is **$\sim 25\times$ more soluble** in blood than air/nitrogen—essential because direct manual de-airing and cardiac massage are impossible.
+- **$\text{CO}_2$ Field Flooding:** Continuous **carbon dioxide insufflation** into the right hemithorax displaces nitrogen from the surgical field, dramatically accelerating resorption of residual intracardiac microbubbles because $\text{CO}_2$ is **$\sim 25\times$ more soluble than $\text{O}_2$** and **$\sim 35\text{--}40\times$ more soluble than $\text{N}_2$** ($\sim 30\times$ more soluble than air) in blood—essential because direct manual de-airing and cardiac massage are impossible.
 
 ## Clinical Targets & Formulas
 - **Venous Drainage & VAVD/KAVD Targets:**

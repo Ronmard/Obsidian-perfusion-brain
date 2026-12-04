@@ -6,7 +6,7 @@ tags:
   - cabg
   - conduit-anatomy
   - anatomy
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "ACC/AHA/SCAI Guideline for Coronary Artery Revascularization (2021)"
@@ -32,8 +32,8 @@ sources:
   - **LIMA-to-LAD 10-Year Patency:** **$> 90\text{--}95\%$** (vs. saphenous vein graft 10-year patency of **$\approx 50\text{--}60\%$**).
   - **Free-Flow Adequacy Target (Intraoperative Prior to Anastomosis):** Typically **$> 40\text{--}60\text{ mL/min}$** (healthy LIMA free flow often reaches $80\text{--}150\text{ mL/min}$ under normal MAP; low free flow mandates inspection for dissection, spasm, or proximal subclavian stenosis).
 - **Anatomical Landmarks & Regional Block Proximity:**
-  - **Distance from Lateral Sternal Border:** **$1\text{--}2\text{ cm}$** lateral to the sternal margin, lying deep to the **transversus thoracis muscle** and anterior to the endothoracic fascia/parietal pleura.
-  - **Relevance to [[Fascial Plane Blocks (PIFB, TTP and ESP)]]:** Both the **parasternal intercostal plane (PIFB)** and **transversus abdominis/thoracis plane (TTP)** blocks target nerves traveling immediately adjacent to the IMA/internal mammary veins—requiring ultrasound Doppler visualization to avoid **IMA puncture or hematoma** (especially detrimental if an intact IMA is planned for CABG).
+  - **Distance from Lateral Sternal Border:** **$1\text{--}2\text{ cm}$** lateral to the sternal margin, lying deep to the **costal cartilages / internal intercostal muscles** and **anterior (superficial) to the transversus thoracis muscle** (which separates the IMA from the endothoracic fascia and parietal pleura from approximately the 2nd/3rd to 6th intercostal spaces; superiorly it rests directly on the endothoracic fascia).
+  - **Relevance to [[Fascial Plane Blocks (PIFB, TTP and ESP)]]:** Both the **parasternal intercostal plane (PIFB)** and **transversus thoracis muscle plane (TTP)** blocks target nerves traveling immediately adjacent to the IMA/internal mammary veins—requiring ultrasound Doppler visualization to avoid **IMA puncture or hematoma** (especially detrimental if an intact IMA is planned for CABG).
 
 ## Pearls & Pitfalls
 - **Sternal Devascularization & Deep Sternal Wound Infection (DSWI):** Harvesting **bilateral IMAs (BIMA)** substantially reduces anterior chest wall collateral perfusion—especially in **insulin-dependent diabetes, obesity, COPD, or chronic steroid use**. Using **skeletonized harvesting** preserves sternal microcirculation and lowers DSWI risk toward single-IMA rates.

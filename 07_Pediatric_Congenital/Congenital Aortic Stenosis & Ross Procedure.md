@@ -8,7 +8,7 @@ tags:
   - ross-procedure
   - konno-procedure
   - lvot-obstruction
-status: draft
+status: verified
 sources:
   - "Jonas RA. Comprehensive Surgical Management of Congenital Heart Disease, 2nd ed."
   - "Gravlee GP, Davis RF, Hammon J, Kussman B. Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th ed."

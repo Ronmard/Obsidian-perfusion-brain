@@ -8,7 +8,7 @@ tags:
   - descending-aorta
   - spinal-cord-protection
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease"

@@ -8,7 +8,7 @@ tags:
   - cerebral-protection
   - aortic-arch
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease"
@@ -43,7 +43,7 @@ sources:
   - **Back-bleeding Check:** Brisk dark-to-bright venous/arterial back-bleeding from the open left common carotid ostium during right-sided uACP is a visual confirmation of collateral crossover across the Circle of Willis.
 
 ## Pearls & Pitfalls
-- **Watch for Incomplete Circle of Willis During Unilateral ACP:** Up to **$15\text{--}20\%$** of adults have an anatomically incomplete **[[Cerebral Circulation & Circle of Willis|Circle of Willis]]** (hypoplastic/absent A1 or posterior communicating segments). If left-sided **[[Cerebral Oximetry|NIRS]]** drops $> 20\%$ below baseline or $> 15\%$ below the right side during right-axillary uACP, immediately notify the surgeon to **convert to bilateral ACP** (cannulate the left common carotid) and check perfusion pressure, $\text{PaCO}_2$, and hematocrit.
+- **Watch for Incomplete Circle of Willis During Unilateral ACP:** Although anatomical variations/incompleteness of the **[[Cerebral Circulation & Circle of Willis|Circle of Willis]]** occur in **$> 40\text{--}50\%$** of adults, **$\sim 10\text{--}17\%$** have a **functionally** incomplete Circle (hypoplastic/absent A1 or communicating segments) impairing contralateral perfusion. If left-sided **[[Cerebral Oximetry|NIRS]]** drops $> 20\%$ below baseline or $> 15\%$ below the right side during right-axillary uACP, immediately notify the surgeon to **convert to bilateral ACP** (cannulate the left common carotid) and check perfusion pressure, $\text{PaCO}_2$, and hematocrit.
 - **Visceral & Spinal Cord Ischemia Limit:** While ACP protects the brain for $60\text{--}90+\text{ min}$, the **lower body (kidneys, liver, gut, and [[Spinal Cord Blood Supply & Artery of Adamkiewicz|spinal cord]]) remains ischemic** during circulatory arrest. At $28^\circ\text{C}$, safe lower-body ischemic time is much shorter ($\sim 30\text{--}45\text{ min}$) than at $20\text{--}22^\circ\text{C}$—if arch reconstruction will be prolonged ($> 45\text{--}60\text{ min}$), cool deeper ($20\text{--}24^\circ\text{C}$) or consider distal aortic perfusion.
 - **Avoid Over-Pressurization & Cerebral Edema:** Excessive ACP flow ($> 15\text{ mL/kg/min}$) or pressure ($> 70\text{--}80\text{ mmHg}$) during hypothermia breaks through **[[Cerebral Autoregulation]]**, causing luxury perfusion, vasogenic **cerebral edema**, and increased microembolic load. Always titrate flow to **both** pressure ($50\text{--}70\text{ mmHg}$) and NIRS.
 - **Atheroembolism & Vessel Dissection Risk:** Direct ostial cannulation of atherosclerotic or dissected arch vessels (common in acute Type A dissection) can dislodge plaque, tear the intima, or perfuse a false lumen—always de-air catheters meticulously, avoid excessive balloon inflation, and verify bilateral radial/femoral pressures and NIRS immediately upon initiating ACP.

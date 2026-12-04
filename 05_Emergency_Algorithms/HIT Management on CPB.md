@@ -8,7 +8,7 @@ tags:
   - bivalirudin
   - anticoagulation
   - crisis-management
-status: draft
+status: verified
 sources:
   - "STS/SCA/AmSECT Clinical Practice Guidelines: Anticoagulation During Cardiopulmonary Bypass (2018)"
   - "ASH Clinical Practice Guidelines: Heparin-Induced Thrombocytopenia (Blood Adv, 2018)"

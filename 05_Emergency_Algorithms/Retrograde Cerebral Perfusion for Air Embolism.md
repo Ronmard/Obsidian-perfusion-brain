@@ -7,7 +7,7 @@ tags:
   - air-embolism
   - retrograde-cerebral-perfusion
   - cerebral-protection
-status: draft
+status: verified
 sources:
   - "Mills NL, Ochsner JL. Massive Air Embolism During Cardiopulmonary Bypass: Causes, Prevention, and Management (J Thorac Cardiovasc Surg, 1980)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."

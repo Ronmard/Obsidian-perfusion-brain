@@ -7,7 +7,7 @@ tags:
   - pump-failure
   - raceway-rupture
   - crisis-management
-status: draft
+status: verified
 sources:
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
@@ -43,9 +43,10 @@ sources:
 ## Clinical Targets & Formulas
 - **Roller Pump Flow Delivery (Hand Cranking & Occlusion):**
   $$Q = \text{SV}_{\text{rev}} \times \text{RPM} = \left(\pi r^2 L_{\text{raceway}}\right) \times \text{RPM}$$
-  - Approximate stroke volume per revolution (typical $6\text{"}$ pump head):
-    - **$1/2\text{"}$ ID tubing:** $\approx 25\text{--}30\text{ mL/rev}$ (requires **$\sim 130\text{--}160\text{ RPM}$** for $4.0\text{ L/min}$).
-    - **$3/8\text{"}$ ID tubing:** $\approx 15\text{--}18\text{ mL/rev}$ (requires **$\sim 220\text{--}260\text{ RPM}$** for $4.0\text{ L/min}$).
+  *(where $L_{\text{raceway}}$ is the total effective compressed tubing length swept per full $360^\circ$ twin-roller revolution)*
+  - Approximate stroke volume per revolution (typical $6\text{"}$ twin-roller pump head):
+    - **$1/2\text{"}$ ID tubing:** $\approx 50\text{--}60\text{ mL/rev}$ (requires **$\sim 67\text{--}80\text{ RPM}$** for $4.0\text{ L/min}$).
+    - **$3/8\text{"}$ ID tubing:** $\approx 25\text{--}35\text{ mL/rev}$ (requires **$\sim 115\text{--}160\text{ RPM}$** for $4.0\text{ L/min}$).
 - **Centrifugal Pump Retrograde Flow Prevention:**
   - Never unclamp the arterial line on a **[[Centrifugal Pump]]** until pump RPM generates a forward pressure head **exceeding patient [[Mean Arterial Pressure|MAP]]** (typically **$> 1{,}500\text{--}1{,}800\text{ RPM}$**, confirmed by positive flow on the ultrasonic flow probe).
 - **Acceptable Emergency Circulating Downtime:** Target **$< 60\text{--}90\text{ seconds}$** at normothermia; maintain **$\text{DO}_2i \ge 280\text{ mL/min/m}^2$** (**[[Goal-Directed Perfusion (DO2i)]]**, **[[DO2i]]**) as soon as flow is restored.

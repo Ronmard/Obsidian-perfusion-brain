@@ -8,7 +8,7 @@ tags:
   - cerebral-protection
   - cpb-conduct
   - technique
-status: draft
+status: verified
 sources:
   - "STS/SCA/AmSECT Clinical Practice Guidelines: Temperature Management During Cardiopulmonary Bypass (Ann Thorac Surg, 2015)"
   - "2024 EACTS/EACTAIC/EBCP Guidelines on Cardiopulmonary Bypass in Adult Cardiac Surgery"

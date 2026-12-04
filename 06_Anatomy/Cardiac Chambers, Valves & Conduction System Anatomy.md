@@ -6,7 +6,7 @@ tags:
   - cardiac-anatomy
   - valves
   - conduction-system
-status: draft
+status: verified
 sources:
   - "Gravlee GP, Davis RF, Hammon J, Kussman B. Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th ed."
   - "Cohn LH, Adams DH. Cardiac Surgery in the Adult, 5th ed."
@@ -43,7 +43,7 @@ sources:
 - **Gorlin Formula (Valve Orifice Area)** & **Simplified Bernoulli Equation (Transvalvular Gradient)**:
   $$\text{AVA} = \frac{\text{CO}}{\text{HR} \times \text{SEP} \times 44.3 \times \sqrt{\Delta P_{\text{mean}}}}$$
   $$\Delta P = 4v^2$$
-  where $\text{SEP}$ is systolic ejection period ($\text{s/beat}$), $\Delta P$ is pressure gradient ($\text{mmHg}$), and $v$ is peak Doppler jet velocity ($\text{m/s}$).
+  where $\text{CO}$ is cardiac output ($\text{mL/min}$), $\text{SEP}$ is systolic ejection period ($\text{s/beat}$), $\Delta P$ is pressure gradient ($\text{mmHg}$), and $v$ is peak Doppler jet velocity ($\text{m/s}$).
 - **Intrinsic Pacemaker Firing Rates**:
   - **SA Node**: $60\text{–}100\text{ bpm}$
   - **AV Junction**: $40\text{–}60\text{ bpm}$

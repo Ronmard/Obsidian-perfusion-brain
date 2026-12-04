@@ -8,7 +8,7 @@ tags:
   - hyperthermia
   - melphalan
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Eggermont AM, de Wilt JH, ten Hagen TL. Current Uses of Isolated Limb Perfusion in the Clinic and a Model System for New Strategies (Lancet Oncol, 2003)"

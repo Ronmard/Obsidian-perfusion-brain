@@ -9,7 +9,7 @@ tags:
   - lv-venting
   - ecpella
   - technique
-status: draft
+status: verified
 sources:
   - "ELSO Guidelines for Adult Cardiac Failure (Extracorporeal Life Support Organization, 2021)"
   - "ELSO Red Book: Extracorporeal Life Support, 6th Ed."

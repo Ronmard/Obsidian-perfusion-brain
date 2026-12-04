@@ -6,7 +6,7 @@ tags:
   - emergency
   - trali
   - crisis-management
-status: draft
+status: verified
 sources:
   - "Vlaar APJ, et al. A Consensus Redefinition of Transfusion-Related Acute Lung Injury (Transfusion, 2019)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."

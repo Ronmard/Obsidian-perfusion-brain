@@ -7,7 +7,7 @@ tags:
   - nephron
   - csa-aki
   - goal-directed-perfusion
-status: draft
+status: verified
 sources:
   - "Gravlee GP, Davis RF, Hammon J, Kussman B. Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th ed."
   - "Hall JE, Hall ME. Guyton and Hall Textbook of Medical Physiology, 14th ed."

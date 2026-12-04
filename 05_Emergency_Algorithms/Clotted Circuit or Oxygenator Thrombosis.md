@@ -8,7 +8,7 @@ tags:
   - oxygenator
   - anticoagulation
   - crisis-management
-status: draft
+status: verified
 sources:
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
   - "STS/SCA/AmSECT Clinical Practice Guidelines: Anticoagulation During Cardiopulmonary Bypass (2018)"

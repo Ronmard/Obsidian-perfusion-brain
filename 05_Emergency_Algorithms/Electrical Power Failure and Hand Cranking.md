@@ -7,7 +7,7 @@ tags:
   - power-failure
   - hand-cranking
   - crisis-management
-status: draft
+status: verified
 sources:
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
@@ -43,11 +43,11 @@ sources:
 ## Clinical Targets & Formulas
 - **Manual Hand-Cranking RPM Requirement ([[Roller Pump]]):**
   $$\text{RPM}_{\text{target}} = \frac{Q_{\text{target}}\ (\text{mL/min})}{\text{SV}_{\text{rev}}\ (\text{mL/rev})}$$
-  - Example ($1/2\text{"}$ ID raceway, $\text{SV}_{\text{rev}} \approx 28\text{ mL/rev}$):
-    - For **$4.0\text{ L/min}$**: $\text{RPM} \approx 143\text{ RPM}$ ($\sim 2.4\text{ turns/sec}$ — very tiring!).
-    - For **$2.5\text{ L/min}$** (reduced flow under mild hypothermia): $\text{RPM} \approx 89\text{ RPM}$ ($\sim 1.5\text{ turns/sec}$ — sustainable with rotation).
-  - Example ($3/8\text{"}$ ID raceway, $\text{SV}_{\text{rev}} \approx 16\text{ mL/rev}$):
-    - For **$4.0\text{ L/min}$**: $\text{RPM} \approx 250\text{ RPM}$ (unsustainable manually; must reduce metabolic demand or switch to larger tubing/backup console).
+  - Example ($1/2\text{"}$ ID raceway, standard $6\text{"}$ twin-roller head, $\text{SV}_{\text{rev}} \approx 55\text{ mL/rev}$):
+    - For **$4.0\text{ L/min}$**: $\text{RPM} \approx 73\text{ RPM}$ ($\sim 1.2\text{ turns/sec}$ — fatiguing over time; rotate operators every $2\text{--}5\text{ min}$).
+    - For **$2.5\text{ L/min}$** (reduced flow under mild hypothermia): $\text{RPM} \approx 45\text{ RPM}$ ($\sim 0.75\text{ turns/sec}$ — sustainable with rotation).
+  - Example ($3/8\text{"}$ ID raceway, standard $6\text{"}$ twin-roller head, $\text{SV}_{\text{rev}} \approx 30\text{ mL/rev}$):
+    - For **$4.0\text{ L/min}$**: $\text{RPM} \approx 133\text{ RPM}$ ($\sim 2.2\text{ turns/sec}$ — very tiring manually; rotate frequently and consider reducing metabolic demand under mild hypothermia or swapping to a backup console).
 - **Centrifugal Hand-Crank Gear Ratio:**
   - Manual centrifugal hand-crank drives use a **step-up gear ratio** (typically **$15:1$ to $30:1$**), so cranking at **$60\text{--}100\text{ RPM}$** generates **$1{,}500\text{--}3{,}000\text{ RPM}$** at the cone impeller to overcome patient **[[Mean Arterial Pressure|MAP]]** ($50\text{--}70\text{ mmHg}$).
 - **Emergency Power Standards:**

@@ -6,7 +6,7 @@ tags:
   - peripheral-cannulation
   - vasculature
   - ecmo
-status: draft
+status: verified
 sources:
   - "Gravlee GP, Davis RF, Hammon J, Kussman B. Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th ed."
   - "Brogan TV, Lequier L, Lorusso R, MacLaren G, Peek G. Extracorporeal Life Support: The ELSO Red Book, 5th ed."

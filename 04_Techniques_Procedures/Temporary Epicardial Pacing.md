@@ -6,7 +6,7 @@ tags:
   - pacing
   - arrhythmias
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Hensley's Practical Approach to Cardiothoracic Anesthesia, 6th Ed."

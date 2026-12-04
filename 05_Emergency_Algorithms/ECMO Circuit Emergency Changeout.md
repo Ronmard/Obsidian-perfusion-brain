@@ -8,7 +8,7 @@ tags:
   - circuit-changeout
   - oxygenator-failure
   - crisis-management
-status: draft
+status: verified
 sources:
   - "ELSO Red Book: Extracorporeal Life Support: The ELSO Red Book, 6th Ed."
   - "ELSO Guidelines for Adult Cardiac Failure & Respiratory Failure"

@@ -9,7 +9,7 @@ tags:
   - aki-prevention
   - cpb-conduct
   - technique
-status: draft
+status: verified
 sources:
   - "Ranucci M, et al. Goal-directed perfusion to reduce acute kidney injury: A randomized trial (GIFT). J Thorac Cardiovasc Surg. 2018;156(5):1918-1927."
   - "2024 EACTS/EACTAIC/EBCP Guidelines on Cardiopulmonary Bypass in Adult Cardiac Surgery"

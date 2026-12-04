@@ -8,7 +8,7 @@ tags:
   - pre-bypass
   - cpb-conduct
   - technique
-status: draft
+status: verified
 sources:
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
   - "2024 EACTS/EACTAIC/EBCP Guidelines on Cardiopulmonary Bypass in Adult Cardiac Surgery"
@@ -18,7 +18,7 @@ sources:
 # Pre-Bypass Safety Checklist
 
 ## Overview
-- Standardized, mandatory pre-initiation verification protocol (AmSECT Standard 2 — *Qualification, Competency, and Support Staff* / *Pre-Bypass Checklist*; EACTS Class I recommendation) performed **before every CPB case** to prevent catastrophic mechanical, gas-supply, anticoagulation, and air-embolism errors.
+- Standardized, mandatory pre-initiation verification protocol (AmSECT Standard 4 — *Checklist*; EACTS Class I recommendation) performed **before every CPB case** to prevent catastrophic mechanical, gas-supply, anticoagulation, and air-embolism errors.
 - Must be executed systematically—ideally via a **challenge-response** or **two-person verification** format—and documented as a permanent part of the perfusion record.
 - Covers seven core safety domains:
   1. **Patient & Plan Verification:** Confirm patient identity, allergies (especially [[Unfractionated Heparin|heparin]]/[[Heparin-Induced Thrombocytopenia|HIT]], [[Protamine Sulfate|protamine]], fish/latex, cold agglutinins), BSA, target flow rates, baseline labs (Hb/Hct, platelets, baseline [[Activated Clotting Time|ACT]]), and blood product availability.
@@ -37,7 +37,7 @@ sources:
   - **Arterial [[Line Pressure Transducer]]:** Zeroed at level of oxygenator/aorta; high-pressure alarm typically **$250\text{--}300\text{ mmHg}$**, servo-cutoff **$300\text{--}350\text{ mmHg}$** (never disable).
   - **Cardioplegia Line Pressure:** High-pressure alarm **$250\text{--}300\text{ mmHg}$** (delivery line) and **$40\text{--}50\text{ mmHg}$** (coronary sinus pressure during [[Retrograde Cardioplegia Delivery]]).
   - **[[Level Sensor]]:** Placed above minimum operating volume of the [[Hard-Shell Venous Reservoir]] (typically **$300\text{--}500\text{ mL}$** adult, **$50\text{--}150\text{ mL}$** pediatric) with active servo-stop/slowdown.
-  - **[[Bubble Detector]]:** Armed on arterial outflow (distal to oxygenator/arterial filter) and cardioplegia line; triggers immediate pump stop on macro-bubble ($\ge 0.3\text{--}0.5\text{ mL}$ or device-specific threshold).
+  - **[[Bubble Detector]]:** Armed on arterial outflow (distal to oxygenator/arterial filter) and cardioplegia line; triggers immediate pump stop on macro-bubble ($\ge 300\text{--}500\ \mu\text{m}$ [$0.3\text{--}0.5\text{ mm}$] single-bubble diameter in adult $3/8\text{"}$ tubing, or $\ge 0.05\text{--}0.1\text{ mL}$ gross bolus / device-specific threshold).
   - **[[Pump Occlusion Calibration]]:** Set to **just non-occlusive** ($\sim 1\text{ cm/min}$ fluid column drop at $30\text{ in}$ / $76\text{ cm}$ hydrostatic head, or dynamic pressure drop $250 \rightarrow 200\text{ mmHg}$ in $10\text{ s}$).
   - **Backup $\text{O}_2$ Tank:** Minimum **$\ge 1000\text{ psi}$** (full E-cylinder $\approx 2000\text{ psi}$, holding $\sim 660\text{ L}$).
   - **[[Heater-Cooler Unit]] Water-to-Blood Gradient:** Verify pre-bypass temperature response; maintain gradient **$\le 10^\circ\text{C}$** during cooling/rewarming ([[Rewarming Protocol]]).

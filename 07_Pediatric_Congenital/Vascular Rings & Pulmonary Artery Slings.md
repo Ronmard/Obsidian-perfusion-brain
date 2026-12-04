@@ -8,7 +8,7 @@ tags:
   - pulmonary-artery-sling
   - double-aortic-arch
   - slide-tracheoplasty
-status: draft
+status: verified
 sources:
   - "Jonas RA. Comprehensive Surgical Management of Congenital Heart Disease, 2nd ed."
   - "Mavroudis C, Backer CL. Pediatric Cardiac Surgery, 4th ed."

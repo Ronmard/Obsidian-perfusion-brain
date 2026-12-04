@@ -8,7 +8,7 @@ tags:
   - retrograde
   - coronary-sinus
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "2024 EACTS/EACTAIC/EBCP Guidelines on Cardiopulmonary Bypass in Adult Cardiac Surgery"
@@ -19,7 +19,7 @@ sources:
 # Retrograde Cardioplegia Delivery
 
 ## Overview
-- Delivery of cardioplegic solution in reverse through the **[[Coronary Sinus & Cardiac Venous Anatomy|coronary sinus (CS)]]** into the myocardial venous network (great, middle, and small cardiac veins and **Thebesian veins**), exiting back through the coronary arterial ostia into the aortic root (or open aorta).
+- Delivery of cardioplegic solution in reverse through the **[[Coronary Sinus & Cardiac Venous Anatomy|coronary sinus (CS)]]** into the myocardial venous network (primarily the great cardiac vein and **Thebesian veins**; note that the middle and small cardiac veins enter near the CS ostium and may be bypassed by the balloon), exiting back through the coronary arterial ostia into the aortic root (or open aorta).
 - **Primary Clinical Indications:**
   - **Moderate-to-Severe Aortic Insufficiency (AI):** Prevents LV distension that occurs with aortic root **[[Antegrade Cardioplegia Delivery]]**.
   - **Severe Multivessel / Left Main Coronary Artery Disease or Chronic Total Occlusions:** Bypasses proximal arterial stenoses to deliver cardioplegia uniformly to ischemic LV subendocardium.
@@ -28,7 +28,7 @@ sources:
   - **Delivery of [[Hot Shot Terminal Reperfusion]]** prior to aortic cross-clamp removal while completing proximal anastomoses or aortotomy closure.
 - **Cannulation & Verification (via [[Cardioplegia Delivery Cannulae]]):**
   - A self-inflating or manually inflated balloon-tipped retrograde cannula (with dedicated pressure-monitoring lumen) is inserted transatrially through the right atrial appendage into the **coronary sinus** (guided by palpation in the AV groove and **TEE** visualization in the mid-esophageal modified bicaval / four-chamber view).
-  - **Pre-Delivery Confirmation:** Verify **ventricularized / pulsatile CS waveform** (or rising CS pressure on test infusion), dark desaturated coronary sinus blood ($S_{cs}O_2 \approx 25\text{--}35\%$), and TEE confirmation of tip $2\text{--}3\text{ cm}$ inside the CS ostium.
+  - **Pre-Delivery Confirmation:** Verify **ventricularized / pulsatile CS waveform** (or rising CS pressure on test infusion), dark desaturated coronary sinus blood ($S_{cs}O_2 \approx 25\text{--}35\%$), and TEE confirmation of tip **$1\text{--}2\text{ cm}$** inside the CS ostium (deeper advancement $> 2\text{--}3\text{ cm}$ risks bypassing the middle/small cardiac veins or wedging in the great cardiac vein).
 - **Anatomical Limitations & Contraindications:**
   - **Incomplete Right Ventricular (RV) & Posterior Septal Protection:** Up to $30\text{--}50\%$ of RV venous drainage empties directly into the right atrium/ventricle via **anterior cardiac veins** and **Thebesian veins** bypassing the CS; therefore, retrograde delivery alone provides **suboptimal RV protection** (often combined with antegrade induction or direct RCA/vein graft dosing).
   - **Persistent Left Superior Vena Cava (PLSVC) Draining into the Coronary Sinus:** Dilated CS prevents balloon seal and shunts cardioplegia up into the systemic venous circulation (relative/absolute contraindication unless PLSVC is snared).

@@ -7,7 +7,7 @@ tags:
   - neonatal-cpb
   - congenital-heart-disease
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Jonas RA. Comprehensive Surgical Management of Congenital Heart Disease, 2nd Ed."

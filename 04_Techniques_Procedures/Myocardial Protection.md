@@ -6,7 +6,7 @@ tags:
   - myocardial-protection
   - cardioplegia
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Buckberg GD, et al. Principles of Myocardial Protection (J Thorac Cardiovasc Surg)"
@@ -21,7 +21,7 @@ sources:
 - **Core Physiological Principles:**
   1. **Rapid Diastolic Electromechanical Arrest:** Eliminating systolic contraction and electrical activity reduces myocardial oxygen consumption ($\text{MVO}_2$) by **$\sim 90\%$** (from $\sim 8\text{--}10\text{ mL O}_2/100\text{ g/min}$ beating-working to $\sim 1.0\text{ mL O}_2/100\text{ g/min}$ arrested at $37^\circ\text{C}$).
      - **Depolarizing Arrest (High $\text{K}^+$):** Extracellular **[[Potassium Chloride]]** ($15\text{--}30\text{ mEq/L}$) shifts resting membrane potential from $-90\text{ mV}$ toward $-50\text{ mV}$, inactivating fast $\text{Na}^+$ channels (classic **[[Buckberg Cardioplegia]]**, **[[Microplegia]]**, **[[Del Nido Cardioplegia]]**).
-     - **Polarized / Hyperpolarized Arrest:** Low-$\text{Na}^+$/$\text{Ca}^{2+}$-free solutions (**[[HTK Custodiol Cardioplegia]]**), $\text{Na}^+$-channel blockade (**[[Lidocaine]]**), $\text{K}_{\text{ATP}}$ openers, or **[[Adenosine]]** + **[[Magnesium Sulfate]]** arrest the heart near resting potential, limiting $\text{Na}^+$ and **[[Calcium Homeostasis|intracellular $\text{Ca}^{2+}$ overload]]**.
+     - **Polarized / Hyperpolarized Arrest:** Low-$\text{Na}^+$/trace-$\text{Ca}^{2+}$ ($0.015\text{ mmol/L}$) solutions (**[[HTK Custodiol Cardioplegia]]**), $\text{Na}^+$-channel blockade (**[[Lidocaine]]**), $\text{K}_{\text{ATP}}$ openers, or **[[Adenosine]]** + **[[Magnesium Sulfate]]** arrest the heart near resting potential, limiting $\text{Na}^+$ and **[[Calcium Homeostasis|intracellular $\text{Ca}^{2+}$ overload]]**.
   2. **Hypothermia ([[Hypothermia Physiology]]):** Cooling the myocardium to $4\text{--}15^\circ\text{C}$ suppresses basal metabolic rate further (reducing $\text{MVO}_2$ to $\sim 0.3\text{ mL O}_2/100\text{ g/min}$ at $10^\circ\text{C}$), slows ATP depletion, and stabilizes cell membranes.
   3. **Prevention of Ventricular Distension:** Placing a **[[Left Ventricular Vent]]** (or aortic root/PA vent) eliminates wall tension ($\sigma = \frac{P \cdot r}{2h}$), prevents subendocardial compression, and clears non-coronary collateral return that warms the heart and washes out cardioplegia.
   4. **Attenuation of Ischemia–Reperfusion Injury:** Buffered pH (histidine, THAM, bicarbonate), osmotic agents (**[[Mannitol]]**) to prevent cellular edema, energy substrates (glutamate/aspartate), hypocalcemia during arrest, and **[[Controlled Aortic Root Reperfusion]]** / **[[Hot Shot Terminal Reperfusion]]** prior to cross-clamp removal.

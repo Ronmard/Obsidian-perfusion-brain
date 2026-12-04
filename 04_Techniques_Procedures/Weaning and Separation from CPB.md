@@ -8,7 +8,7 @@ tags:
   - cpb-conduct
   - hemodynamics
   - technique
-status: draft
+status: verified
 sources:
   - "2024 EACTS/EACTAIC/EBCP Guidelines on Cardiopulmonary Bypass in Adult Cardiac Surgery"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."

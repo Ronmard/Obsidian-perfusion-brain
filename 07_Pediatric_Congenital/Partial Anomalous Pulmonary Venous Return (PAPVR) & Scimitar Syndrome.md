@@ -8,7 +8,7 @@ tags:
   - scimitar-syndrome
   - warden-procedure
   - acyanotic-chd
-status: draft
+status: verified
 sources:
   - "Jonas RA. Comprehensive Surgical Management of Congenital Heart Disease, 2nd ed."
   - "Mavroudis C, Backer CL. Pediatric Cardiac Surgery, 4th ed."

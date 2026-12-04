@@ -6,7 +6,7 @@ tags:
   - congenital-heart
   - atrial-switch
   - pediatric
-status: draft
+status: verified
 sources:
   - "Jonas, Comprehensive Surgical Management of Congenital Heart Disease, 2nd Ed."
   - "Mavroudis & Backer, Pediatric Cardiac Surgery, 4th Ed."

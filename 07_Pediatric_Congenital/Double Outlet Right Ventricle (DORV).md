@@ -8,7 +8,7 @@ tags:
   - taussig-bing
   - rastelli
   - congenital-heart-disease
-status: draft
+status: verified
 sources:
   - "Jonas RA. Comprehensive Surgical Management of Congenital Heart Disease, 2nd ed."
   - "Mavroudis C, Backer CL. Pediatric Cardiac Surgery, 4th ed."
@@ -20,11 +20,11 @@ sources:
 ## Overview
 - **Double Outlet Right Ventricle (DORV)** — Spectrum of conotruncal anomalies (~1–3% of CHD) in which **both great arteries (aorta and pulmonary artery) arise wholly or predominantly ($\ge 50\%$ of each semilunar valve, classically the "50% rule") from the morphologic RV**, with a **VSD** serving as the **sole outlet for the LV**.
 - **Anatomical & Physiological Classification (Based on VSD Location & Pulmonary Outflow)**:
-  1. **Subaortic VSD without PS ("VSD-type" DORV, ~50%)**: Behaves physiologically like a large unrestrictive **VSD** with left-to-right shunt, pulmonary overcirculation, and CHF (see [[Atrial & Ventricular Septal Defects (ASD, VSD, AVSD)]]).
-  2. **Subaortic VSD with PS ("TOF-type" DORV, ~30%)**: Behaves physiologically like **[[Tetralogy of Fallot (TOF) & MAPCAs|Tetralogy of Fallot]]** with right-to-left shunting, cyanosis, and RVOTO/hypercyanotic spells.
+  1. **Subaortic VSD without PS ("VSD-type" DORV, ~25–30%)**: Behaves physiologically like a large unrestrictive **VSD** with left-to-right shunt, pulmonary overcirculation, and CHF (see [[Atrial & Ventricular Septal Defects (ASD, VSD, AVSD)]]).
+  2. **Subaortic VSD with PS ("TOF-type" DORV, ~25–30%)**: Behaves physiologically like **[[Tetralogy of Fallot (TOF) & MAPCAs|Tetralogy of Fallot]]** with right-to-left shunting, cyanosis, and RVOTO/hypercyanotic spells.
   3. **Subpulmonary VSD ("TGA-type" / Taussig-Bing Anomaly, ~15–20%)**: LV ejects preferentially into the PA while RV ejects into the aorta — behaves like **[[Transposition of the Great Arteries (d-TGA) & Arterial Switch Operation|d-TGA + VSD]]** with severe cyanosis and frequently associated **aortic arch hypoplasia / [[Patent Ductus Arteriosus (PDA), Coarctation & Interrupted Aortic Arch|coarctation of the aorta]]** (~50%).
-  4. **Doubly Committed VSD (~5%)**: VSD lies directly beneath both semilunar valves (often amenable to straightforward intraventricular baffling).
-  5. **Non-Committed (Remote) VSD (~10%)**: VSD is distant from both great arteries (e.g., inlet or muscular VSD), often with straddling AV valve chordae — most complex to baffle and frequently requires **complex biventricular tunneling** or **single-ventricle palliation** (see [[Stage II & III Palliation (Bidirectional Glenn & Fontan Completion)]]).
+  4. **Doubly Committed VSD (~5–10%)**: VSD lies directly beneath both semilunar valves (often amenable to straightforward intraventricular baffling).
+  5. **Non-Committed (Remote) VSD (~10–15%)**: VSD is distant from both great arteries (e.g., inlet or muscular VSD), often with straddling AV valve chordae — most complex to baffle and frequently requires **complex biventricular tunneling** or **single-ventricle palliation** (see [[Stage II & III Palliation (Bidirectional Glenn & Fontan Completion)]]).
 - **Surgical Repair Strategies**:
   - **VSD-Type DORV**: **Intraventricular tunnel repair (LV-to-aorta baffle)** via right atriotomy/ventriculotomy; VSD may require anterior-superior enlargement if restrictive.
   - **TOF-Type DORV**: **Intraventricular LV-to-aorta baffle** + **RVOT reconstruction** (transannular patch, infundibular resection, or **RV-to-PA conduit** if an anomalous coronary crosses the RVOT).

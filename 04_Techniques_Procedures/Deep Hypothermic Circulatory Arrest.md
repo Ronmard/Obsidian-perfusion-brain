@@ -8,7 +8,7 @@ tags:
   - aortic-arch
   - cerebral-protection
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease"
@@ -56,7 +56,7 @@ sources:
   - **Cerebral Oximetry ([[Cerebral Oximetry|NIRS]]):** Baseline $\text{rSO}_2$ monitored continuously; alert threshold is a **$> 20\%$ relative drop** from baseline or absolute **$< 50\%$**.
 - **Rewarming Protocol (See [[Rewarming Protocol]]):**
   - After reinstituting CPB and meticulous de-airing, initiate **cold reperfusion** ($18\text{--}20^\circ\text{C}$) for **$5\text{--}10\text{ min}$** before active rewarming.
-  - Rewarm slowly (**$\le 0.5^\circ\text{C/min}$**), keeping arterial outlet blood **$\le 37.0^\circ\text{C}$** and water-to-blood gradient **$\le 4\text{--}6^\circ\text{C}$** (never $> 10^\circ\text{C}$) to prevent cerebral hyperthermia and neurologic injury.
+  - Rewarm slowly (**$\le 0.5^\circ\text{C/min}$**), keeping arterial outlet blood **$\le 37.0^\circ\text{C}$**, arterial-to-venous blood gradient **$\le 4^\circ\text{C}$** (once arterial temperature $> 30^\circ\text{C}$), and water-to-blood gradient **$\le 10^\circ\text{C}$** (typically $\le 6\text{--}8^\circ\text{C}$) to prevent cerebral hyperthermia and neurologic injury.
 
 ## Pearls & Pitfalls
 - **Pre-Arrest Checklist (Perfusionist Critical Actions):**
@@ -65,7 +65,7 @@ sources:
   3. **Drain venous blood into the [[Hard-Shell Venous Reservoir|venous reservoir]]** as flow is reduced to zero, then **clamp both arterial and venous lines** simultaneously to prevent exsanguination into the reservoir or air entrainment into the arterial cannula.
   4. **Open the AV recirculation bridge** (recirculate blood through the **[[Hollow-Fiber Membrane Oxygenator|oxygenator]]** at $200\text{--}500\text{ mL/min}$ during arrest) so stagnant blood in the circuit does not clot or stratify thermally, and turn sweep gas low ($0.5\text{--}1.0\text{ L/min}$).
   5. **Start the DHCA timer** and call out elapsed arrest time every $5\text{--}10\text{ minutes}$ to the surgical team.
-- **Avoid Premature Arrest Before Core Equilibration:** Rapid cooling with a large thermal gradient drops nasopharyngeal temperature faster than deep brain parenchyma or visceral organs, leading to temperature drift upward ("afterdrop"/rebound) during arrest and inadequate neuroprotection—always cool for at least **$20\text{--}30\text{ min}$** and verify venous blood temperature and **[[SvO2]]** ($> 85\text{--}95\%$ indicating metabolic suppression).
+- **Avoid Premature Arrest Before Core Equilibration:** Rapid cooling with a large thermal gradient drops nasopharyngeal temperature faster than deep brain parenchyma or visceral organs, leading to upward temperature drift (**passive thermal drift / rebound warming**) during arrest and inadequate neuroprotection—always cool for at least **$20\text{--}30\text{ min}$** and verify venous blood temperature and **[[SvO2]]** ($> 85\text{--}95\%$ indicating metabolic suppression).
 - **Severe Post-DHCA Coagulopathy:** Deep hypothermia profoundly impairs **[[Platelet Physiology and Dysfunction|platelet function]]** and enzymatic **[[Coagulation Cascade]]** kinetics, while prolonged CPB depletes fibrinogen and clotting factors—anticipate high bleeding risk, use **[[Thromboelastography|TEG]]** / **[[Rotational Thromboelastometry|ROTEM]]**, and prepare blood products (platelets, cryoprecipitate/**[[Fibrinogen Concentrate]]**, FFP/**[[Prothrombin Complex Concentrate]]**) plus antifibrinolytics (**[[Tranexamic Acid]]** or **[[Aminocaproic Acid]]**).
 - **Glucose Control Is Critical:** Hyperglycemia ($> 180\text{ mg/dL}$) during cerebral ischemia exacerbates anaerobic **[[Lactate Metabolism|lactic acidosis]]** and worsens neurologic injury—manage tightly with **[[Insulin]]** infusion while avoiding hypoglycemia.
 - **Meticulous De-Airing Before Resuming Antegrade Flow:** Before restoring full systemic CPB after arch repair, de-air the arch and head vessels (often via brief **[[Retrograde Cerebral Perfusion|RCP]]** or low-flow antegrade flushing with head-down positioning) to prevent catastrophic **[[Massive Air Embolism]]**.

@@ -7,7 +7,7 @@ tags:
   - venous-drainage
   - venous-chattering
   - crisis-management
-status: draft
+status: verified
 sources:
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
@@ -62,4 +62,4 @@ sources:
 - **High CVP + Poor Venous Return = Mechanical Problem (Not Hypovolemia):** Adding liters of crystalloid when CVP is already elevated will cause severe **hemodilution**, **hepatic/splanchnic congestion**, **cerebral edema**, and **myocardial distension** without fixing the obstructed cannula or **[[Venous Air Lock]]**.
 - **Always Watch the Reservoir Level First:** Even a brief distraction during troubleshooting can drain the **[[Hard-Shell Venous Reservoir]]** dry—reduce arterial flow immediately so the **[[Level Sensor]]** never has to save you from a **[[Massive Air Embolism]]**.
 - **Check the Reservoir Vent Port Immediately on Gravity Drainage:** If a **[[Hard-Shell Venous Reservoir]]** vent port is inadvertently capped or clamped (e.g., after transitioning off **[[Vacuum-Assisted Venous Drainage|VAVD]]**), air displaced by returning blood pressurizes the reservoir, stopping venous return completely and risking **retrograde air embolism** up the venous line.
-- **Persistent Chattering During Cardiac Lifting (OPCAB / Mitral / Lateral Wall Exposure):** Lifting the apex frequently kinks the IVC/cavoatrial junction—coordinate transiently reduced flow with the surgeon rather than escalating vacuum or dumping excessive volume that will overload the patient once the heart is set back down.
+- **Persistent Chattering During Cardiac Lifting (On-Pump CABG / Mitral / Lateral Wall Exposure):** Lifting the apex frequently kinks the IVC/cavoatrial junction—coordinate transiently reduced flow with the surgeon rather than escalating vacuum or dumping excessive volume that will overload the patient once the heart is set back down.

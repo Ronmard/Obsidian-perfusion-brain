@@ -6,7 +6,7 @@ tags:
   - emergency
   - taco
   - crisis-management
-status: draft
+status: verified
 sources:
   - "ISBT/IHN/AABB Surveillance Criteria for Transfusion-Associated Circulatory Overload (2018)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."

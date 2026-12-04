@@ -6,7 +6,7 @@ tags:
   - pulmonary-anatomy
   - dual-circulation
   - gas-exchange
-status: draft
+status: verified
 sources:
   - "Gravlee GP, Davis RF, Hammon J, Kussman B. Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th ed."
   - "West JB, Luks AM. West's Respiratory Physiology: The Essentials, 11th ed."

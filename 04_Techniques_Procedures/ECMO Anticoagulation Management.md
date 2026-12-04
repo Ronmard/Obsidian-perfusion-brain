@@ -9,7 +9,7 @@ tags:
   - bivalirudin
   - anti-xa
   - technique
-status: draft
+status: verified
 sources:
   - "ELSO Adult and Pediatric Anticoagulation Guidelines (Extracorporeal Life Support Organization, 2021)"
   - "ELSO Red Book: Extracorporeal Life Support, 6th Ed."

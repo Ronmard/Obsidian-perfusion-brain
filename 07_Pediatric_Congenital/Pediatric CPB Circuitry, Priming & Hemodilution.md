@@ -7,7 +7,7 @@ tags:
   - circuit-miniaturization
   - priming
   - hemodilution
-status: draft
+status: verified
 sources:
   - "Gravlee GP, Davis RF, Hammon J, Kussman B. Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th ed."
   - "Jonas RA. Comprehensive Surgical Management of Congenital Heart Disease, 2nd ed."

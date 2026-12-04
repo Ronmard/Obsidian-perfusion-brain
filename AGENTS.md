@@ -86,7 +86,7 @@ sources:
 ## 8. Vault Maintenance Backlog
 *(Active work items — update progress or remove each item once resolved.)*
 
-- [ ] **Systematic Clinical Verification Pass (`draft` → `verified`, 293 / 387 verified):**
+- [x] **Systematic Clinical Verification Pass (`draft` → `verified`, 387 / 387 verified — 100% Complete):**
   - **Workflow:** Verify notes top-down following `00_Maps_of_Content/Perfusion_MOC.md` in subsection batches (using the stronger parent model per Section 7). **Always report any clinical inaccuracies or discrepancies to the user before making edits.**
   - **Completed:**
     - [x] `01_Physiology/` — Oxygen Transport & Metabolism (9/9 verified)
@@ -109,8 +109,17 @@ sources:
     - [x] `03_Hardware_Circuitry/` — Monitoring & Diagnostics (6/6 verified)
     - [x] `03_Hardware_Circuitry/` — Mechanical Circulatory Support Hardware (6/6 verified) — **`03_Hardware_Circuitry/` 100% complete (38/38)**
     - [x] `04_Techniques_Procedures/` — Circuit Preparation & Blood Conservation (9/9 verified)
-  - **Next Up:**
-    - [ ] `04_Techniques_Procedures/` — remaining 32 notes (Conduct of CPB, Myocardial Protection, Special Procedures, ECLS/MCS)
-    - [ ] `05_Emergency_Algorithms/` (27 notes)
-    - [ ] `06_Anatomy/` (12 notes)
-    - [ ] `07_Pediatric_Congenital/` (23 notes)
+    - [x] `04_Techniques_Procedures/` — Conduct of Cardiopulmonary Bypass (12/12 verified)
+    - [x] `04_Techniques_Procedures/` — Myocardial Protection Techniques (5/5 verified)
+    - [x] `04_Techniques_Procedures/` — Special Perfusion Procedures (10/10 verified)
+    - [x] `04_Techniques_Procedures/` — ECLS & Mechanical Circulatory Support Management (5/5 verified) — **`04_Techniques_Procedures/` 100% complete (41/41)**
+    - [x] `05_Emergency_Algorithms/` — Air & Gas Embolism (4/4 verified)
+    - [x] `05_Emergency_Algorithms/` — Hardware, Power & Circuit Failures (6/6 verified)
+    - [x] `05_Emergency_Algorithms/` — Cannulation & Surgical Crises (5/5 verified)
+    - [x] `05_Emergency_Algorithms/` — Anticoagulation, Coagulopathy & Reaction Crises (8/8 verified)
+    - [x] `05_Emergency_Algorithms/` — Hemodynamic & Metabolic Emergencies (4/4 verified) — **`05_Emergency_Algorithms/` 100% complete (27/27)**
+    - [x] `06_Anatomy/` — Cardiovascular & Cannulation Anatomy (6/6 verified)
+    - [x] `06_Anatomy/` — Major Organ Systems & Microanatomy (6/6 verified) — **`06_Anatomy/` 100% complete (12/12)**
+    - [x] `07_Pediatric_Congenital/` — Neonatal Physiology & Pediatric CPB Conduct (3/3 verified)
+    - [x] `07_Pediatric_Congenital/` — Acyanotic & Cyanotic Congenital Lesions (16/16 verified)
+    - [x] `07_Pediatric_Congenital/` — Single-Ventricle Pathway & Staged Palliation (4/4 verified) — **`07_Pediatric_Congenital/` 100% complete (23/23)**

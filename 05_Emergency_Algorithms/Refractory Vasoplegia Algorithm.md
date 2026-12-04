@@ -9,7 +9,7 @@ tags:
   - methylene-blue
   - hydroxocobalamin
   - crisis-management
-status: draft
+status: verified
 sources:
   - "Busse LW et al. Vasoplegic Syndrome Following Cardiothoracic Surgery — Review of Pathophysiology and Update of Treatment Options (Crit Care, 2020)"
   - "Ortoleva JP, Cobey FC. A Systematic Approach to the Treatment of Vasoplegia Based on Recent Advances in Pharmacotherapy (J Cardiothorac Vasc Anesth, 2019)"

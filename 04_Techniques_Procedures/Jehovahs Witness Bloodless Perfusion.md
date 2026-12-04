@@ -7,7 +7,7 @@ tags:
   - jehovahs-witness
   - blood-conservation
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "2021 STS/SCA/AmSECT/SABM Update to the Clinical Practice Guidelines on Patient Blood Management"

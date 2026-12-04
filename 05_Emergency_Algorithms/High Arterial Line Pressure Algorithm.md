@@ -8,7 +8,7 @@ tags:
   - high-pressure-excursion
   - crisis-management
   - safety
-status: draft
+status: verified
 sources:
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
@@ -40,7 +40,7 @@ sources:
      - **High $P_{\text{pre}}$ + Normal/Low $P_{\text{post}}$ (Rising $\Delta P_{\text{oxy}}$):**
        - Check **[[Activated Clotting Time|ACT]]** immediately; administer additional **[[Unfractionated Heparin]]** (or **[[Antithrombin III Concentrate]]** if **[[Heparin Resistance]]**).
        - If **external [[Arterial Line Filter]]** is obstructed: open the **filter bypass loop** (only if equipped and per protocol—note loss of distal filtration).
-       - If **High-Pressure Excursion (HPE)** is suspected (early on CPB, adequate ACT): check temperature (rewarming can help cold agglutinins), consider **[[Epoprostenol]]** / vasodilator or brief flow reduction; if $\Delta P_{\text{oxy}}$ continues rising or exceeds limits, perform immediate **[[Oxygenator Failure and Changeout]]**.
+       - If **High-Pressure Excursion (HPE)** is suspected (early on CPB, adequate ACT): check temperature (rewarming can help cold agglutinins), consider **[[Epoprostenol]] (prostacyclin, for platelet-mediated HPE)** or brief flow reduction; if $\Delta P_{\text{oxy}}$ continues rising or exceeds limits, perform immediate **[[Oxygenator Failure and Changeout]]**.
        - If **[[Clotted Circuit or Oxygenator Thrombosis]]** is confirmed: perform immediate **[[Oxygenator Failure and Changeout]]**.
   5. **Assess Cannula Sizing & Blood Viscosity (Persistent Moderate Elevation):**
      - If cannula is undersized for body surface area / flow demand, discuss adding a **second arterial cannula (Y-connector)** or optimizing hemodilution/temperature to lower blood viscosity ($\eta$).

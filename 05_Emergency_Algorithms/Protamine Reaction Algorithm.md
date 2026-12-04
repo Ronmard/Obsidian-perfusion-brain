@@ -8,7 +8,7 @@ tags:
   - anaphylaxis
   - pulmonary-hypertension
   - crisis-management
-status: draft
+status: verified
 sources:
   - "Horrow JC. Protamine: A Review of Its Toxicity (Anesth Analg, 1985)"
   - "STS/SCA/AmSECT Clinical Practice Guidelines: Anticoagulation During Cardiopulmonary Bypass (2018)"

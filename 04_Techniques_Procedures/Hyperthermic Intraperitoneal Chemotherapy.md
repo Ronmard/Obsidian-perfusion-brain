@@ -7,7 +7,7 @@ tags:
   - oncology-perfusion
   - hyperthermia
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Sugarbaker PH. Cytoreductive Surgery & Perioperative Chemotherapy for Peritoneal Surface Malignancy, 2nd Ed."

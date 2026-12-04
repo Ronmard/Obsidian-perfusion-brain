@@ -7,7 +7,7 @@ tags:
   - reperfusion
   - cardioplegia
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Buckberg GD. Controlled Reperfusion After Ischemia (J Thorac Cardiovasc Surg, 1986; 2002)"

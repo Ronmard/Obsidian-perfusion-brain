@@ -9,7 +9,7 @@ tags:
   - qp-qs-balance
   - parallel-circulation
   - cyanotic-chd
-status: draft
+status: verified
 sources:
   - "Jonas RA. Comprehensive Surgical Management of Congenital Heart Disease, 2nd ed."
   - "Mavroudis C, Backer CL. Pediatric Cardiac Surgery, 4th ed."
@@ -59,7 +59,7 @@ sources:
 - **A "Pink" HLHS Neonate ($SpO_2 > 88\text{–}90\%$) Is in Impending Shock**:
   - High arterial saturation indicates excessive **pulmonary overcirculation ($Q_p/Q_s > 2\text{–}3:1$)** with massive diastolic runoff stealing flow from the **coronary, cerebral, mesenteric, and renal beds** — expect hypotension, lactic acidosis, necrotizing enterocolitis (NEC), and abrupt cardiac arrest if $FiO_2$ and ventilation are not immediately adjusted.
 - **Never Interpret $SaO_2$ Without $SvO_2$ and Lactate**:
-  - An $SaO_2$ of $75\%$ can reflect *either* a well-balanced circulation ($Q_p/Q_s = 1.0$, $SvO_2 = 50\%$) *or* catastrophic low cardiac output with pulmonary overcirculation ($Q_p/Q_s = 2.5$, $SvO_2 = 25\%$) — always track **[[SvO2]]**, **[[Cerebral Oximetry|somatic/cerebral NIRS]]**, and **[[Lactate Metabolism|lactate]]** together.
+  - An $SaO_2$ of $75\%$ can reflect *either* a well-balanced circulation ($Q_p/Q_s = 1.0$, $SvO_2 = 50\%$) *or* catastrophic low cardiac output with pulmonary overcirculation ($Q_p/Q_s = 2.0$, $SvO_2 = 25\%$) — always track **[[SvO2]]**, **[[Cerebral Oximetry|somatic/cerebral NIRS]]**, and **[[Lactate Metabolism|lactate]]** together.
 - **Hyperoxia & Hyperventilation Trigger Acute Cardiovascular Collapse**:
   - Administering $100\%\ O_2$ or hyperventilating during resuscitation or anesthesia induction acutely collapses PVR, floods the lungs, drops aortic diastolic pressure, and triggers **coronary ischemia and ventricular fibrillation**.
 - **Extreme Vulnerability of the Diminutive Ascending Aorta (Aortic Atresia)**:

@@ -8,7 +8,7 @@ tags:
   - hemorrhage
   - air-embolism
   - crisis-management
-status: draft
+status: verified
 sources:
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."

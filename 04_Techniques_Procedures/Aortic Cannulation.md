@@ -6,7 +6,7 @@ tags:
   - cannulation
   - cpb-conduct
   - technique
-status: draft
+status: verified
 sources:
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
   - "Hensley's Practical Approach to Cardiothoracic Anesthesia, 6th Ed."
@@ -42,7 +42,7 @@ sources:
   - **Maximum Safe Arterial Line Pressure:** Typically **$< 250\text{--}300\text{ mmHg}$** at full CPB flow (avoid $> 300\text{ mmHg}$ to limit shear **[[Hemolysis on CPB|hemolysis]]**, jet-stream endothelial injury / sandblasting, and tubing blow-off).
   - **Typical Adult Cannula Size:** **$20\text{--}24\text{ Fr}$** (select tip inner diameter to accommodate $Q_{\text{full}} = 2.2\text{--}2.4\text{ L/min/m}^2$ with $\Delta P < 100\text{--}150\text{ mmHg}$).
 - **Decannulation Timing:**
-  - Remove **[[Venous Cannulae]]** after **[[Weaning and Separation from CPB]]**, perform **[[Retrograde Autologous Priming]]** / residual pump blood salvage as indicated, and typically **retain the aortic cannula** until a test dose and initial $30\text{--}50\%$ of **[[Post-Bypass Protamine Administration]]** are tolerated without catastrophic reaction.
+  - Remove **[[Venous Cannulae]]** after **[[Weaning and Separation from CPB]]**, perform residual pump blood salvage (via **[[Autotransfusion Cell Saver]]** or direct reinfusion) or **[[Modified Ultrafiltration|MUF]]** as indicated, and typically **retain the aortic cannula** until a test dose and initial $30\text{--}50\%$ of **[[Post-Bypass Protamine Administration]]** are tolerated without catastrophic reaction.
 
 ## Pearls & Pitfalls
 - **Recognize Iatrogenic [[Aortic Dissection on CPB]] Immediately:** Abruptly spiking arterial line pressure ($> 250\text{--}300\text{ mmHg}$), absent pulsatility on test check, falling radial MAP, unilateral **[[Cerebral Oximetry|NIRS]]** drop, blue/expanding aortic adventitial hematoma, or sudden loss of venous return demand **stopping CPB immediately** and executing the **[[High Arterial Line Pressure Algorithm]]**.

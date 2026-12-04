@@ -8,7 +8,7 @@ tags:
   - hemostasis
   - cpb-conduct
   - technique
-status: draft
+status: verified
 sources:
   - "STS/SCA/AmSECT Clinical Practice Guidelines: Anticoagulation During Cardiopulmonary Bypass (Ann Thorac Surg, 2018)"
   - "2024 EACTS/EACTAIC/EBCP Guidelines on Cardiopulmonary Bypass in Adult Cardiac Surgery"

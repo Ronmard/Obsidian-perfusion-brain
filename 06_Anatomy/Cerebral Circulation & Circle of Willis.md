@@ -6,7 +6,7 @@ tags:
   - cerebral-anatomy
   - circle-of-willis
   - neuroprotection
-status: draft
+status: verified
 sources:
   - "Gravlee GP, Davis RF, Hammon J, Kussman B. Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th ed."
   - "Cohn LH, Adams DH. Cardiac Surgery in the Adult, 5th ed."

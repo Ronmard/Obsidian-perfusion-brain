@@ -6,7 +6,7 @@ tags:
   - blood-management
   - hemostasis
   - technique
-status: draft
+status: verified
 sources:
   - "STS/SCA/AmSECT/SABM Update to the Clinical Practice Guidelines on Patient Blood Management (2021)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
@@ -20,7 +20,7 @@ sources:
 - **Platelet Transfusion** restores primary hemostasis (platelet adhesion, aggregation, and thrombin-generation phospholipid surface) in bleeding cardiac surgery patients experiencing **quantitative thrombocytopenia** and/or **qualitative [[Platelet Physiology and Dysfunction|platelet dysfunction]]** induced by cardiopulmonary bypass (CPB) or antiplatelet therapy.
 - **Pathophysiology of Post-CPB Platelet Defect:**
   - **Hemodilution:** Prime volume acutely lowers circulating platelet count by $30\text{--}50\%$.
-  - **Activation, Consumption & Degranulation:** Shear stress, **[[Autotransfusion Cell Saver|cardiotomy suction]]**, air-blood interfaces, and foreign circuit surfaces activate GPIIb/IIIa and trigger $\alpha$-granule depletion, leaving circulating platelets "exhausted" and refractory to agonists despite near-normal counts.
+  - **Activation, Consumption & Degranulation:** Shear stress, **[[Cardiotomy Suction|cardiotomy suction]]**, air-blood interfaces, and foreign circuit surfaces activate GPIIb/IIIa and trigger $\alpha$-granule depletion, leaving circulating platelets "exhausted" and refractory to agonists despite near-normal counts.
   - **Preoperative Antiplatelet Drugs:** Residual **[[Aspirin]]**, **[[Clopidogrel]]**, **[[Prasugrel]]**, **[[Ticagrelor]]**, or **[[Cangrelor]]** markedly compound post-CPB microvascular bleeding.
 - **Evidence-Based Transfusion Protocol:**
   1. **Exclude Surgical Bleeding & Residual Heparin:** Confirm complete **[[Post-Bypass Protamine Administration]]** (**[[Activated Clotting Time|ACT]]** back to baseline / heparinase-TEG check) and adequate **[[Fibrinogen Concentrate|fibrinogen]]** (**[[Cryoprecipitate]]** if hypofibrinogenemic) before transfusing platelets.

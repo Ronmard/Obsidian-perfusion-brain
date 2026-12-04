@@ -8,7 +8,7 @@ tags:
   - dantrolene
   - hypermetabolism
   - crisis-management
-status: draft
+status: verified
 sources:
   - "MHAUS (Malignant Hyperthermia Association of the United States) — Acute MH Crisis Management Protocol"
   - "Metterlein T et al. Malignant Hyperthermia During Cardiopulmonary Bypass (J Cardiothorac Vasc Anesth, 2011)"

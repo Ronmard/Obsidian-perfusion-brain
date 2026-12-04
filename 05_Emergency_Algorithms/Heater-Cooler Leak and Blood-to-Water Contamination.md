@@ -8,7 +8,7 @@ tags:
   - heat-exchanger
   - crisis-management
   - infection-control
-status: draft
+status: verified
 sources:
   - "AmSECT Standards and Guidelines for Perfusion Practice (2023)"
   - "Gravlee's Cardiopulmonary Bypass and Mechanical Support: Principles and Practice, 4th Ed."
@@ -44,8 +44,9 @@ sources:
 - **Transmembrane / Heat-Exchanger Pressure Gradient Rule:**
   $$P_{\text{blood}} > P_{\text{water}} \quad \text{at all times during CPB}$$
   *(If $P_{\text{water}} > P_{\text{blood}}$, non-sterile hypotonic water crosses into the arterial blood stream)*
-- **Water-Side Pressure Safety Limit:**
-  - Typical **[[Heater-Cooler Unit]]** water supply pressure: **$< 15\text{--}30\text{ psi}$** (device-specific; many units operate at **$< 10\text{--}15\text{ psi}$** or **$< 50\text{--}100\text{ mmHg}$** at the heat exchanger inlet via pressure-relief valves).
+- **Water-Side Pressure Safety Limits:**
+  - **Maximum rated heat-exchanger water-side pressure (manufacturer IFU):** Typically **$\le 15\text{--}30\text{ psi}$** ($\sim 775\text{--}1{,}550\text{ mmHg}$; device-specific).
+  - **Safe operating water pressure at the heat exchanger:** Maintain **$P_{\text{water}} < P_{\text{blood}}$** (e.g., **$< 150\text{ mmHg}$** or **$< 2\text{--}3\text{ psi}$**, or use negative-pressure water-draw systems where supported) so any pinhole breach leaks blood-to-water rather than forcing non-sterile water into the bloodstream.
 - **Pre-Bypass Pressure Testing Threshold:**
   - Run the **[[Heater-Cooler Unit]]** water circuit through the dry oxygenator heat exchanger for **$\ge 5\text{--}10\text{ minutes}$ BEFORE priming** with crystalloid/blood to visually detect any water droplets weeping into the blood compartment.
 - **Acute Water-to-Blood Diagnostic Labs:**
