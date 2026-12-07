@@ -29,6 +29,7 @@
 - [[Coronary Artery Disease]]
 - [[Myocardial Infarction]]
 - [[Aortic Stenosis]]
+- [[Aortic Dissection Classifications]]
 - [[Cardiac Tamponade]]
 - [[Thromboembolism]]
 - [[Autoregulation of Organ Blood Flow]]
