@@ -392,6 +392,7 @@
 ### ECLS & Mechanical Circulatory Support Management
 - [[VA-ECMO Management and Weaning]]
 - [[VV-ECMO Management and Recirculation]]
+- [[Extracorporeal Carbon Dioxide Removal]] (ECCO2R)
 - [[ECMO Anticoagulation Management]]
 - [[Differential Hypoxemia Management]] (Harlequin Syndrome)
 - [[LV Unloading on VA-ECMO]]

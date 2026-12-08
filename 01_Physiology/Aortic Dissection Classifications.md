@@ -8,7 +8,7 @@ tags:
   - pathophysiology
   - cannulation
   - cerebral-protection
-status: draft
+status: verified
 sources:
   - "Isselbacher EM, Preventza O, Hamilton Black J III, et al. 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease. Circulation. 2022;146(24):e334-e482."
   - "Lombardi JV, Hughes GC, Appoo JJ, et al. Society for Vascular Surgery (SVS) and Society of Thoracic Surgeons (STS) Reporting Standards for Type B Aortic Dissections. Ann Thorac Surg. 2020;109(3):959-981."

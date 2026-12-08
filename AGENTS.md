@@ -86,15 +86,15 @@ sources:
 ## 8. Vault Maintenance Backlog
 *(Active work items — update progress or remove each item once resolved.)*
 
-- [x] **Systematic Clinical Verification Pass (`draft` → `verified`, 387 / 387 verified — 100% Complete):**
+- [x] **Systematic Clinical Verification Pass (`draft` → `verified`, 389 / 389 verified — 100% Complete):**
   - **Workflow:** Verify notes top-down following `00_Maps_of_Content/Perfusion_MOC.md` in subsection batches (using the stronger parent model per Section 7). **Always report any clinical inaccuracies or discrepancies to the user before making edits.**
   - **Completed:**
     - [x] `01_Physiology/` — Oxygen Transport & Metabolism (9/9 verified)
-    - [x] `01_Physiology/` — Cardiovascular & Hemodynamic Physiology (16/16 verified)
+    - [x] `01_Physiology/` — Cardiovascular & Hemodynamic Physiology (17/17 verified)
     - [x] `01_Physiology/` — Acid-Base, Electrolytes & Thermoregulation (10/10 verified)
     - [x] `01_Physiology/` — Hematology & Coagulation Physiology (21/21 verified)
     - [x] `01_Physiology/` — Organ-Specific & Congenital Pathophysiology (7/7 verified)
-    - [x] `01_Physiology/` — Autonomic Receptors & Humoral Signaling (5/5 verified) — **`01_Physiology/` 100% complete (68/68)**
+    - [x] `01_Physiology/` — Autonomic Receptors & Humoral Signaling (5/5 verified) — **`01_Physiology/` 100% complete (69/69)**
     - [x] `02_Pharmacology/` — Anticoagulation & Reversal (27/27 verified)
     - [x] `02_Pharmacology/` — Antiplatelet Agents & Reversal (20/20 verified)
     - [x] `02_Pharmacology/` — Antifibrinolytics & Hemostatic Agents (22/22 verified)
@@ -112,7 +112,7 @@ sources:
     - [x] `04_Techniques_Procedures/` — Conduct of Cardiopulmonary Bypass (12/12 verified)
     - [x] `04_Techniques_Procedures/` — Myocardial Protection Techniques (5/5 verified)
     - [x] `04_Techniques_Procedures/` — Special Perfusion Procedures (10/10 verified)
-    - [x] `04_Techniques_Procedures/` — ECLS & Mechanical Circulatory Support Management (5/5 verified) — **`04_Techniques_Procedures/` 100% complete (41/41)**
+    - [x] `04_Techniques_Procedures/` — ECLS & Mechanical Circulatory Support Management (6/6 verified) — **`04_Techniques_Procedures/` 100% complete (42/42)**
     - [x] `05_Emergency_Algorithms/` — Air & Gas Embolism (4/4 verified)
     - [x] `05_Emergency_Algorithms/` — Hardware, Power & Circuit Failures (6/6 verified)
     - [x] `05_Emergency_Algorithms/` — Cannulation & Surgical Crises (5/5 verified)
