@@ -203,6 +203,7 @@
 - [[Sodium Nitroprusside]]
 - [[Nicardipine]]
 - [[Clevidipine]]
+- [[Phentolamine]]
 - [[Inhaled Nitric Oxide]]
 - [[Epoprostenol]]
 - [[Sildenafil]]

@@ -46,7 +46,7 @@ sources:
   - **Hematocrit**: Maintain **$40\text{–}45\%$** (optimizes $CaO_2$, systemic **[[DO2i]]**, and blood viscosity to moderate $Q_p$).
 - **Manipulating PVR & SVR to Balance $Q_p/Q_s$**:
   - **Treating Pulmonary Overcirculation ($Q_p/Q_s > 1.5\text{–}2.0$; $SpO_2 > 85\text{–}90\%$, low DBP, rising lactate, falling somatic NIRS)**:
-    - *Reduce SVR (Preferred for Systemic [[DO2i]])*: **[[Milrinone]]** ($0.5\ \mu\text{g/kg/min}$), **[[Sodium Nitroprusside]]**, or alpha-blockade (phenoxybenzamine/phentolamine).
+    - *Reduce SVR (Preferred for Systemic [[DO2i]])*: **[[Milrinone]]** ($0.5\ \mu\text{g/kg/min}$), **[[Sodium Nitroprusside]]**, or alpha-blockade ([[Phenoxybenzamine|phenoxybenzamine]]/[[Phentolamine|phentolamine]]).
     - *Increase PVR*: Wean **$FiO_2$ to $0.21$** (room air; avoid unnecessary supplemental $O_2$), allow **permissive hypercapnia ($PaCO_2\ 45\text{–}55\text{ mmHg}$, $pH\ 7.30\text{–}7.35$)**, apply **PEEP ($5\text{–}8\text{ cmH}_2\text{O}$)**, and maintain Hct $40\text{–}45\%$.
   - **Treating Pulmonary Undercirculation ($Q_p/Q_s < 0.7$; $SpO_2 < 70\%$)**:
     - *Reduce PVR*: Increase $FiO_2$, mild hyperventilation ($PaCO_2\ 32\text{–}35\text{ mmHg}$), alkalinization, **[[Inhaled Nitric Oxide|iNO]]** ($20\text{ ppm}$).

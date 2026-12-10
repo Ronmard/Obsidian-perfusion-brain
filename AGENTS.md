@@ -86,7 +86,7 @@ sources:
 ## 8. Vault Maintenance Backlog
 *(Active work items — update progress or remove each item once resolved.)*
 
-- [x] **Systematic Clinical Verification Pass (`draft` → `verified`, 389 / 389 verified — 100% Complete):**
+- [x] **Systematic Clinical Verification Pass (`draft` → `verified`, 390 / 390 verified — 100% Complete):**
   - **Workflow:** Verify notes top-down following `00_Maps_of_Content/Perfusion_MOC.md` in subsection batches (using the stronger parent model per Section 7). **Always report any clinical inaccuracies or discrepancies to the user before making edits.**
   - **Completed:**
     - [x] `01_Physiology/` — Oxygen Transport & Metabolism (9/9 verified)
@@ -98,10 +98,10 @@ sources:
     - [x] `02_Pharmacology/` — Anticoagulation & Reversal (27/27 verified)
     - [x] `02_Pharmacology/` — Antiplatelet Agents & Reversal (20/20 verified)
     - [x] `02_Pharmacology/` — Antifibrinolytics & Hemostatic Agents (22/22 verified)
-    - [x] `02_Pharmacology/` — Vasopressors, Inotropes & Vasodilators (37/37 verified)
+    - [x] `02_Pharmacology/` — Vasopressors, Inotropes & Vasodilators (38/38 verified)
     - [x] `02_Pharmacology/` — Antiarrhythmic Agents (26/26 verified)
     - [x] `02_Pharmacology/` — Cardioplegia & Myocardial Protection Agents (10/10 verified)
-    - [x] `02_Pharmacology/` — Anesthetics, Diuretics & Adjuncts (36/36 verified) — **`02_Pharmacology/` 100% complete (178/178)**
+    - [x] `02_Pharmacology/` — Anesthetics, Diuretics & Adjuncts (36/36 verified) — **`02_Pharmacology/` 100% complete (179/179)**
     - [x] `03_Hardware_Circuitry/` — Blood Pumps (3/3 verified)
     - [x] `03_Hardware_Circuitry/` — Gas Exchange & Thermal Regulation (4/4 verified)
     - [x] `03_Hardware_Circuitry/` — Reservoirs, Cannulae & Tubing (11/11 verified)
