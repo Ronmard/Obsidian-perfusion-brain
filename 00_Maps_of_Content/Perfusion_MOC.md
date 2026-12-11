@@ -78,6 +78,7 @@
 - [[Stroke]]
 - [[Acute Kidney Injury on CPB]]
 - [[Pulmonary Mechanics and Shunt Fraction]]
+- [[Oxygenation Index]]
 - [[Cyanotic Congenital Heart Defects]]
 - [[Acyanotic Congenital Heart Defects]]
 

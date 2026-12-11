@@ -23,6 +23,11 @@ sources:
 - Monitored continuously on CPB via [[Inline Blood Gas Monitor]] ([[SvO2]], Hb/Hct, $P_aO_2$), pump flow, and serial arterial/venous blood gases.
 
 ## Clinical Targets & Formulas
+- **Oxygen-Carrying Capacity ($O_2\text{ Capacity}$, in $\text{mL } O_2/\text{dL}$):**
+  $$O_2\text{ Capacity} = 1.34 \times \text{Hb}$$
+  - Maximum volume of $O_2$ chemically bound by hemoglobin at $100\%$ saturation ($S O_2 = 1.00$), excluding dissolved $O_2$; $\text{Hb}$ in $\text{g/dL}$; Hüfner's constant $= 1.34\text{ mL } O_2/\text{g Hb}$ in vivo (theoretical pure $\text{Hb} = 1.39\text{ mL } O_2/\text{g Hb}$).
+  - Normal adult value ($\text{Hb } 12\text{--}16\text{ g/dL}$): $\approx 16.1\text{--}21.4\text{ mL } O_2/\text{dL}$ ($\sim 20.1\text{ mL } O_2/\text{dL}$ at $\text{Hb} = 15\text{ g/dL}$).
+  - Relates directly to saturation ($S O_2 = \frac{O_2\text{ bound to Hb}}{O_2\text{ Capacity}} \times 100\%$) and oxygen content ($C_aO_2 = (O_2\text{ Capacity} \times S_aO_2) + (0.0031 \times P_aO_2)$); depends strictly on functional $\text{Hb}$ (reduced by hemodilution, $\text{COHb}$, and $\text{MetHb}$, unaffected by $P_aO_2$ or shifts in the [[Oxyhemoglobin Dissociation Curve]]).
 - **Arterial and Venous Oxygen Content ($C_aO_2$, $C_vO_2$, in $\text{mL } O_2/\text{dL}$):**
   $$C_aO_2 = (1.34 \times \text{Hb} \times S_aO_2) + (0.0031 \times P_aO_2)$$
   $$C_vO_2 = (1.34 \times \text{Hb} \times S_vO_2) + (0.0031 \times P_vO_2)$$
