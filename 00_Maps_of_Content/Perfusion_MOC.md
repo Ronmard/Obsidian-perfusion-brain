@@ -287,6 +287,37 @@
 - [[Calcium Chloride]]
 - [[Ondansetron]]
 
+### Antibiotics & Perioperative Antimicrobials
+- [[Perioperative Antibiotics and CPB-ECMO Antimicrobial Reference]]
+- [[Cephalosporins (Perioperative Prophylaxis and Broad-Spectrum Beta-Lactams)]]
+- [[Glycopeptides and Lipopeptides (MRSA and Gram-Positive Coverage)]]
+- [[Penicillins, Beta-Lactamase Inhibitors and Carbapenems]]
+- [[Aminoglycosides and Rifamycins (Endocarditis Synergy and Prosthetic Biofilm)]]
+- [[Lincosamides, Oxazolidinones and Macrolides (Protein Synthesis Inhibitors)]]
+- [[Fluoroquinolones and Specialized Gram-Negative or Biofilm Agents]]
+- [[Cefazolin]]
+- [[Cefuroxime]]
+- [[Ceftriaxone]]
+- [[Cefepime]]
+- [[Ceftaroline]]
+- [[Vancomycin]]
+- [[Daptomycin]]
+- [[Nafcillin]]
+- [[Ampicillin]]
+- [[Piperacillin-Tazobactam]]
+- [[Meropenem]]
+- [[Aztreonam]]
+- [[Gentamicin]]
+- [[Tobramycin]]
+- [[Rifampin]]
+- [[Clindamycin]]
+- [[Linezolid]]
+- [[Azithromycin]]
+- [[Ciprofloxacin]]
+- [[Levofloxacin]]
+- [[Trimethoprim-Sulfamethoxazole]]
+- [[Metronidazole]]
+
 ---
 
 ## 3. Extracorporeal Instrumentation & Circuitry
